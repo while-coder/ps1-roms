@@ -1,0 +1,52 @@
+{
+  "updated_at": "2026-12-17",
+  "rom_url_base": "./roms/",
+  "games": [
+    {
+      "name": "VoXide",
+      "name_en": "VoXide",
+      "rom_name": "voxide",
+      "publisher": "Bonnie Studios",
+      "genre": "沙盒",
+      "system": "PS1",
+      "tags": [
+        "Homebrew",
+        "CUE/BIN"
+      ],
+      "dependencies": [
+        "voxide.bin"
+      ],
+      "source_url": "https://github.com/EBonura/voxide/tree/0ad45c42b13e9973c032541f933499c22ed9d581",
+      "file_name": "voxide.cue",
+      "download_url": "voxide.cue",
+      "file_size": 72,
+      "sha256": "82670382ae83b2fa9ffc6d585b325e2fe526967ed892c9fa4e3d133c1e202ac4"
+    },
+    {
+      "name": "Cortex Ignition Tech Demo",
+      "name_en": "Cortex Ignition Tech Demo",
+      "rom_name": "cortex-ignition",
+      "publisher": "Bonnie Studios",
+      "genre": "动作",
+      "system": "PS1",
+      "tags": [
+        "Homebrew",
+        "CHD"
+      ],
+      "dependencies": [],
+      "source_url": "https://github.com/EBonura/PSoXide-editor/tree/0f12f4d8f5ebaf2ab3bdf0bd1a7a0469166d7c58",
+      "file_name": "cortex-ignition.chd",
+      "download_url": "cortex-ignition.chd",
+      "file_size": 14932282,
+      "sha256": "33009661c80b6463efec1c5b38737365a48e034af2a8b7b45302a2e73b0b4c90"
+    }
+  ],
+  "dependency_files": [
+    {
+      "file_name": "voxide.bin",
+      "download_url": "voxide.bin",
+      "file_size": 2511936,
+      "sha256": "7a37a390e637bdcbcaa92c43d0d419a28ec1badeb0289772611b3d828ee749ca"
+    }
+  ]
+}
