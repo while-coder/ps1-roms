@@ -39,6 +39,92 @@
       "download_url": "cortex-ignition.chd",
       "file_size": 14932282,
       "sha256": "33009661c80b6463efec1c5b38737365a48e034af2a8b7b45302a2e73b0b4c90"
+    },
+    {
+      "name": "Elemental Pinball",
+      "name_en": "Elemental Pinball",
+      "rom_name": "elemental-pinball-eu",
+      "genre": "弹珠",
+      "system": "PS1",
+      "tags": [
+        "欧洲版",
+        "CHD"
+      ],
+      "dependencies": [],
+      "source_url": "https://archive.org/details/ps1-psx-roms",
+      "file_name": "Elemental Pinball (Europe).chd",
+      "download_url": "https://s3.us.archive.org/ps1-psx-roms/Elemental%20Pinball%20%28Europe%29.chd",
+      "file_size": 1552716,
+      "sha256": "a58a95ad676c1d4c7c0d48e0926be13f516c9607a642573ebe6f64405c40b491"
+    },
+    {
+      "name": "Air Hockey",
+      "name_en": "Air Hockey",
+      "rom_name": "air-hockey-eu",
+      "genre": "体育",
+      "system": "PS1",
+      "tags": [
+        "欧洲版",
+        "CHD"
+      ],
+      "dependencies": [],
+      "source_url": "https://archive.org/details/ps1-psx-roms",
+      "file_name": "Air Hockey (Europe).chd",
+      "download_url": "https://s3.us.archive.org/ps1-psx-roms/Air%20Hockey%20%28Europe%29.chd",
+      "file_size": 5693189,
+      "sha256": "bc00de4e1429c59f5438056e55e4532b3d72066a2ca161a21e1b4eff64a083b1"
+    },
+    {
+      "name": "Batman Forever: The Arcade Game",
+      "name_en": "Batman Forever - The Arcade Game",
+      "rom_name": "batman-forever-arcade-eu",
+      "genre": "动作",
+      "system": "PS1",
+      "tags": [
+        "欧洲版",
+        "CHD"
+      ],
+      "dependencies": [],
+      "source_url": "https://archive.org/details/ps1-psx-roms",
+      "file_name": "Batman Forever - The Arcade Game (Europe).chd",
+      "download_url": "https://s3.us.archive.org/ps1-psx-roms/Batman%20Forever%20-%20The%20Arcade%20Game%20%28Europe%29.chd",
+      "file_size": 25585735,
+      "sha256": "edb468898e385e91e1cca52556c4a97f8f1e1dfe3704b5698da2bbd7063c24c4"
+    },
+    {
+      "name": "古惑狼 3 / Crash Bandicoot 3: Warped",
+      "name_en": "Crash Bandicoot 3 - Warped",
+      "rom_name": "crash-bandicoot-3-eu",
+      "genre": "平台动作",
+      "system": "PS1",
+      "tags": [
+        "欧洲版",
+        "CHD"
+      ],
+      "dependencies": [],
+      "source_url": "https://archive.org/details/ps1-psx-roms",
+      "file_name": "Crash Bandicoot 3 - Warped (Europe) (En,Fr,De,Es,It).chd",
+      "download_url": "https://s3.us.archive.org/ps1-psx-roms/Crash%20Bandicoot%203%20-%20Warped%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.chd",
+      "file_size": 137949765,
+      "sha256": "c5f726e7931808c753d7db7dea3086594ab9b4e01516682a3473f33d09799a2b"
+    },
+    {
+      "name": "Croc: Legend of the Gobbos（试玩版）",
+      "name_en": "Croc - Legend of the Gobbos",
+      "rom_name": "croc-demo-eu",
+      "genre": "平台动作",
+      "system": "PS1",
+      "tags": [
+        "欧洲版",
+        "CHD",
+        "试玩版"
+      ],
+      "dependencies": [],
+      "source_url": "https://archive.org/details/ps1-psx-roms",
+      "file_name": "Croc - Legend of the Gobbos (Europe) (Demo).chd",
+      "download_url": "https://s3.us.archive.org/ps1-psx-roms/Croc%20-%20Legend%20of%20the%20Gobbos%20%28Europe%29%20%28Demo%29.chd",
+      "file_size": 34734333,
+      "sha256": "79459cc3a0c76d1b6f4d55bfcf8808a8e94aa35466e1d380ac2e5217980b220d"
     }
   ],
   "dependency_files": [
