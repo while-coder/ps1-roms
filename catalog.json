@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-30",
   "rom_url_base": "./roms/",
   "games": [
     {
@@ -7,7 +7,8 @@
       "name_en": "VoXide",
       "rom_name": "voxide",
       "publisher": "Bonnie Studios",
-      "genre": "沙盒",
+      "genre": "模拟",
+      "subgenre": "沙盒",
       "system": "PS1",
       "tags": [
         "Homebrew",
@@ -46,7 +47,8 @@
       "name": "元素弹球（欧版）",
       "name_en": "Elemental Pinball",
       "rom_name": "elemental-pinball-eu",
-      "genre": "弹珠",
+      "genre": "休闲",
+      "subgenre": "弹珠",
       "system": "PS1",
       "tags": [
         "欧洲版",
@@ -65,6 +67,7 @@
       "name_en": "Air Hockey",
       "rom_name": "air-hockey-eu",
       "genre": "体育",
+      "subgenre": "桌上运动",
       "system": "PS1",
       "tags": [
         "欧洲版",
@@ -83,6 +86,7 @@
       "name_en": "Batman Forever - The Arcade Game",
       "rom_name": "batman-forever-arcade-eu",
       "genre": "动作",
+      "subgenre": "动作过关",
       "system": "PS1",
       "tags": [
         "欧洲版",
@@ -100,7 +104,8 @@
       "name": "古惑狼 3 - 扭曲（欧版）（En/Fr/De/Es/It）",
       "name_en": "Crash Bandicoot 3 - Warped",
       "rom_name": "crash-bandicoot-3-eu",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "system": "PS1",
       "tags": [
         "欧洲版",
@@ -118,7 +123,8 @@
       "name": "超级克拉鳄（欧版）（试玩版）",
       "name_en": "Croc - Legend of the Gobbos",
       "rom_name": "croc-demo-eu",
-      "genre": "平台动作",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "system": "PS1",
       "tags": [
         "欧洲版",
@@ -145,6 +151,8 @@
   "size_only_games": [
     {
       "name": "007 - 明日帝国（法版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "007 - Demain ne Meurt Jamais (France)",
       "system": "PS1",
       "tags": [
@@ -159,6 +167,8 @@
     },
     {
       "name": "007 - 明日帝国（德版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "007 - Der Morgen stirbt nie (Germany)",
       "system": "PS1",
       "tags": [
@@ -173,6 +183,8 @@
     },
     {
       "name": "007 - 黑日危机（德版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "007 - Die Welt ist nicht genug (Germany)",
       "system": "PS1",
       "tags": [
@@ -187,6 +199,8 @@
     },
     {
       "name": "007 - 黑日危机（西班牙版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "007 - El mundo nunca es suficiente (Spain)",
       "system": "PS1",
       "tags": [
@@ -201,6 +215,8 @@
     },
     {
       "name": "007 - 黑日危机（法版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "007 - Le Monde ne Suffit Pas (France)",
       "system": "PS1",
       "tags": [
@@ -215,6 +231,8 @@
     },
     {
       "name": "007 - 黑日危机（欧版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "007 - The World Is Not Enough (Europe)",
       "system": "PS1",
       "tags": [
@@ -229,6 +247,8 @@
     },
     {
       "name": "007 - 明日帝国（欧版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "007 - Tomorrow Never Dies (Europe)",
       "system": "PS1",
       "tags": [
@@ -243,6 +263,8 @@
     },
     {
       "name": "007赛车（欧版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "007 Racing (Europe)",
       "system": "PS1",
       "tags": [
@@ -257,6 +279,8 @@
     },
     {
       "name": "007赛车（法版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "007 Racing (France)",
       "system": "PS1",
       "tags": [
@@ -271,6 +295,8 @@
     },
     {
       "name": "007赛车（德版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "007 Racing (Germany)",
       "system": "PS1",
       "tags": [
@@ -285,6 +311,8 @@
     },
     {
       "name": "歌星制造（欧版）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "100% Star (Europe)",
       "system": "PS1",
       "tags": [
@@ -299,6 +327,8 @@
     },
     {
       "name": "歌星制造（法版）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "100% Star (France)",
       "system": "PS1",
       "tags": [
@@ -313,6 +343,8 @@
     },
     {
       "name": "FIFA 2002韩日世界杯（欧版）（En/Sv）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "2002 FIFA World Cup Korea Japan (Europe) (En,Sv)",
       "system": "PS1",
       "tags": [
@@ -327,6 +359,8 @@
     },
     {
       "name": "FIFA 2002韩日世界杯（德版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "2002 FIFA World Cup Korea Japan (Germany)",
       "system": "PS1",
       "tags": [
@@ -341,6 +375,8 @@
     },
     {
       "name": "FIFA 2002韩日世界杯（意版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "2002 FIFA World Cup Korea Japan (Italy)",
       "system": "PS1",
       "tags": [
@@ -355,6 +391,8 @@
     },
     {
       "name": "FIFA 2002韩日世界杯（西班牙版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "2002 FIFA World Cup Korea Japan (Spain)",
       "system": "PS1",
       "tags": [
@@ -369,6 +407,8 @@
     },
     {
       "name": "2X极限运动（欧版）",
+      "genre": "体育",
+      "subgenre": "极限运动",
       "name_en": "2Xtreme (Europe)",
       "system": "PS1",
       "tags": [
@@ -383,6 +423,8 @@
     },
     {
       "name": "蓝精灵赛车（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "竞速",
+      "subgenre": "卡丁车",
       "name_en": "3, 2, 1, Smurf! My First Racing Game (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -397,6 +439,8 @@
     },
     {
       "name": "360 度竞速（欧版）（En/Fr/De/Es/It/Sv）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "360 Three Sixty (Europe) (En,Fr,De,Es,It,Sv)",
       "system": "PS1",
       "tags": [
@@ -411,6 +455,8 @@
     },
     {
       "name": "3D百战小旅鼠（欧版）",
+      "genre": "益智",
+      "subgenre": "逻辑解谜",
       "name_en": "3D Lemmings (Europe)",
       "system": "PS1",
       "tags": [
@@ -425,6 +471,8 @@
     },
     {
       "name": "4-4-2阵形足球（欧版）（En/Fr/De/Es）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "4-4-2 Soccer (Europe) (En,Fr,De,Es)",
       "system": "PS1",
       "tags": [
@@ -439,6 +487,8 @@
     },
     {
       "name": "夜半童惊魂（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "40 Winks (Europe)",
       "system": "PS1",
       "tags": [
@@ -453,6 +503,8 @@
     },
     {
       "name": "夜半童惊魂（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "40 Winks (Italy)",
       "system": "PS1",
       "tags": [
@@ -467,6 +519,8 @@
     },
     {
       "name": "夜半童惊魂（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "40 Winks (Spain)",
       "system": "PS1",
       "tags": [
@@ -481,6 +535,8 @@
     },
     {
       "name": "无限试驾 3（欧版）（En/Fr/De/Es/It）",
+      "genre": "竞速",
+      "subgenre": "越野竞速",
       "name_en": "4x4 World Trophy (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -495,6 +551,8 @@
     },
     {
       "name": "五星赛车（欧版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "5 Star Racing (Europe)",
       "system": "PS1",
       "tags": [
@@ -509,6 +567,8 @@
     },
     {
       "name": "冷血杀手（西班牙版）（第 1 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "A Sangre Fria (Spain) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -524,6 +584,8 @@
     },
     {
       "name": "冷血杀手（西班牙版）（第 2 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "A Sangre Fria (Spain) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -539,6 +601,8 @@
     },
     {
       "name": "冷血杀手（意版）（第 1 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "A Sangue Freddo (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -554,6 +618,8 @@
     },
     {
       "name": "冷血杀手（意版）（第 2 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "A Sangue Freddo (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -569,6 +635,8 @@
     },
     {
       "name": "A2赛车 - 欧洲巡回赛（荷兰版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "A2 Racer - Europa Tour (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -583,6 +651,8 @@
     },
     {
       "name": "澳大利亚足球 99（澳版）",
+      "genre": "体育",
+      "subgenre": "橄榄球",
       "name_en": "AFL 99 (Australia)",
       "system": "PS1",
       "tags": [
@@ -597,6 +667,8 @@
     },
     {
       "name": "越野机车热力赛（欧版）（En/Fr/De）",
+      "genre": "竞速",
+      "subgenre": "摩托竞速",
       "name_en": "ATV - Quad Power Racing (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -611,6 +683,8 @@
     },
     {
       "name": "越野机车疯狂（欧版）（En/Fr/De/It）",
+      "genre": "竞速",
+      "subgenre": "摩托竞速",
       "name_en": "ATV Mania (Europe) (En,Fr,De,It)",
       "system": "PS1",
       "tags": [
@@ -625,6 +699,8 @@
     },
     {
       "name": "越野机车挑战赛（欧版）",
+      "genre": "竞速",
+      "subgenre": "摩托竞速",
       "name_en": "ATV Racers (Europe)",
       "system": "PS1",
       "tags": [
@@ -639,6 +715,8 @@
     },
     {
       "name": "20世纪前锋列传（法版）（En/Fr/De/Es/It/Pt）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Absolute Football (France) (En,Fr,De,Es,It,Pt)",
       "system": "PS1",
       "tags": [
@@ -653,6 +731,8 @@
     },
     {
       "name": "皇牌空战 2（欧版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Ace Combat 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -667,6 +747,8 @@
     },
     {
       "name": "皇牌空战 2（法版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Ace Combat 2 (France)",
       "system": "PS1",
       "tags": [
@@ -681,6 +763,8 @@
     },
     {
       "name": "皇牌空战 2（德版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Ace Combat 2 (Germany)",
       "system": "PS1",
       "tags": [
@@ -695,6 +779,8 @@
     },
     {
       "name": "皇牌空战 3 - 电脑空间（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Ace Combat 3 - Electrosphere (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -709,6 +795,8 @@
     },
     {
       "name": "低音垂钓（欧版）",
+      "genre": "体育",
+      "subgenre": "钓鱼",
       "name_en": "Action Bass (Europe)",
       "system": "PS1",
       "tags": [
@@ -723,6 +811,8 @@
     },
     {
       "name": "暴力战士 - 极限行动（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Action Man - Destruction X (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -737,6 +827,8 @@
     },
     {
       "name": "机动人 - 极限行动（欧版）（En/Fr/De/Es/It/Nl/Sv/No/Da/Fi）（EDC）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Action Man - Mission Xtreme (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (EDC)",
       "system": "PS1",
       "tags": [
@@ -751,6 +843,8 @@
     },
     {
       "name": "机动人 - 极限行动（欧版）（En/Fr/De/Es/It/Nl/Sv/No/Da/Fi）（无 EDC）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Action Man - Mission Xtreme (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (No EDC)",
       "system": "PS1",
       "tags": [
@@ -765,12 +859,13 @@
     },
     {
       "name": "Action Replay 2 金手指代码存档盘（德版）（第 2 张盘）（德语版）（非官方）",
+      "genre": "其他",
+      "subgenre": "工具",
       "name_en": "Action Replay 2 Code Archive Disk (Germany) (Disc 2) (German Edition) (Unl)",
       "system": "PS1",
       "tags": [
         "CHD",
-        "多碟",
-        "工具"
+        "多碟"
       ],
       "dependencies": [],
       "source_url": "https://archive.org/details/ps1-psx-roms",
@@ -780,12 +875,13 @@
     },
     {
       "name": "Action Replay 2 金手指工具 v2.23（欧版）（En/Fr/De/It）（第 2 张盘）（附赠 PSone 金手指代码）（非官方）",
+      "genre": "其他",
+      "subgenre": "工具",
       "name_en": "Action Replay 2 Version 2.23 (Europe) (En,Fr,De,It) (Disc 2) (Bonus PSone Codes!) (Unl)",
       "system": "PS1",
       "tags": [
         "CHD",
-        "多碟",
-        "工具"
+        "多碟"
       ],
       "dependencies": [],
       "source_url": "https://archive.org/details/ps1-psx-roms",
@@ -795,11 +891,12 @@
     },
     {
       "name": "Action Replay CDX 金手指工具（法版）",
+      "genre": "其他",
+      "subgenre": "工具",
       "name_en": "Action Replay CDX (France)",
       "system": "PS1",
       "tags": [
-        "CHD",
-        "工具"
+        "CHD"
       ],
       "dependencies": [],
       "source_url": "https://archive.org/details/ps1-psx-roms",
@@ -809,6 +906,8 @@
     },
     {
       "name": "超拟真高尔夫（欧版）",
+      "genre": "体育",
+      "subgenre": "高尔夫",
       "name_en": "Actua Golf (Europe)",
       "system": "PS1",
       "tags": [
@@ -823,6 +922,8 @@
     },
     {
       "name": "超拟真高尔夫 2（欧版）",
+      "genre": "体育",
+      "subgenre": "高尔夫",
       "name_en": "Actua Golf 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -837,6 +938,8 @@
     },
     {
       "name": "超拟真高尔夫 3（欧版）",
+      "genre": "体育",
+      "subgenre": "高尔夫",
       "name_en": "Actua Golf 3 (Europe)",
       "system": "PS1",
       "tags": [
@@ -851,6 +954,8 @@
     },
     {
       "name": "超拟真冰球（欧版）（En/Fr/De/Sv/Fi）",
+      "genre": "体育",
+      "subgenre": "冰球",
       "name_en": "Actua Ice Hockey (Europe) (En,Fr,De,Sv,Fi)",
       "system": "PS1",
       "tags": [
@@ -865,6 +970,8 @@
     },
     {
       "name": "最终八球（欧版）",
+      "genre": "体育",
+      "subgenre": "台球",
       "name_en": "Actua Pool (Europe)",
       "system": "PS1",
       "tags": [
@@ -879,6 +986,8 @@
     },
     {
       "name": "超拟真足球 联赛篇（欧版）（En/Fr）（v1.0）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Actua Soccer (Europe) (En,Fr) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -893,6 +1002,8 @@
     },
     {
       "name": "超拟真足球 联赛篇（欧版）（En/Fr）（v1.1）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Actua Soccer (Europe) (En,Fr) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -907,6 +1018,8 @@
     },
     {
       "name": "超拟真足球 俱乐部版（欧版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Actua Soccer - Club Edition (Europe)",
       "system": "PS1",
       "tags": [
@@ -921,6 +1034,8 @@
     },
     {
       "name": "超拟真足球 2（欧版）（En/Fr）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Actua Soccer 2 (Europe) (En,Fr)",
       "system": "PS1",
       "tags": [
@@ -935,6 +1050,8 @@
     },
     {
       "name": "超拟真足球 2（德版）（En/De）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Actua Soccer 2 (Germany) (En,De)",
       "system": "PS1",
       "tags": [
@@ -949,6 +1066,8 @@
     },
     {
       "name": "超拟真足球 2（意版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Actua Soccer 2 (Italy)",
       "system": "PS1",
       "tags": [
@@ -963,6 +1082,8 @@
     },
     {
       "name": "超拟真足球 3（欧版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Actua Soccer 3 (Europe)",
       "system": "PS1",
       "tags": [
@@ -977,6 +1098,8 @@
     },
     {
       "name": "超拟真足球 3（德版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Actua Soccer 3 (Germany)",
       "system": "PS1",
       "tags": [
@@ -991,6 +1114,8 @@
     },
     {
       "name": "超拟真足球 3（意版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Actua Soccer 3 (Italy)",
       "system": "PS1",
       "tags": [
@@ -1005,6 +1130,8 @@
     },
     {
       "name": "超拟真网球（欧版）（Fr/De）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "Actua Tennis (Europe) (Fr,De)",
       "system": "PS1",
       "tags": [
@@ -1019,6 +1146,8 @@
     },
     {
       "name": "超拟真网球（欧版）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "Actua Tennis (Europe)",
       "system": "PS1",
       "tags": [
@@ -1033,6 +1162,8 @@
     },
     {
       "name": "阿迪布和帕齐拉的秘密（欧版）（En/Fr/De/Es/It）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Adiboo & Paziral's Secret (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -1047,6 +1178,8 @@
     },
     {
       "name": "阿迪布和绿色阴影（法版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Adibou et L'Ombre Verte (France)",
       "system": "PS1",
       "tags": [
@@ -1061,6 +1194,8 @@
     },
     {
       "name": "阿迪达斯能量足球（欧版）（En/Fr/De/Es/It）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Adidas Power Soccer (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -1075,6 +1210,8 @@
     },
     {
       "name": "阿迪达斯能量足球 2（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Adidas Power Soccer 2 (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -1089,6 +1226,8 @@
     },
     {
       "name": "阿迪达斯足球 '98（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Adidas Power Soccer 98 (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -1103,6 +1242,8 @@
     },
     {
       "name": "阿迪达斯足球 '98（法版）（试玩版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Adidas Power Soccer 98 (France) (Demo)",
       "system": "PS1",
       "tags": [
@@ -1118,6 +1259,8 @@
     },
     {
       "name": "阿迪达斯足球 '98（德版）（试玩版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Adidas Power Soccer 98 (Germany) (Demo)",
       "system": "PS1",
       "tags": [
@@ -1133,6 +1276,8 @@
     },
     {
       "name": "阿迪达斯能量足球 97（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Adidas Power Soccer International '97 (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -1147,6 +1292,8 @@
     },
     {
       "name": "龙与地下城 - 铁与血 - 魔域战士（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Advanced Dungeons & Dragons - Iron & Blood - Warriors of Ravenloft (Europe)",
       "system": "PS1",
       "tags": [
@@ -1161,6 +1308,8 @@
     },
     {
       "name": "秘密司令大作战（欧版）（En/Fr/De/Es）",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "name_en": "Agent Armstrong (Europe) (En,Fr,De,Es)",
       "system": "PS1",
       "tags": [
@@ -1175,6 +1324,8 @@
     },
     {
       "name": "火线攻击 F - 111X（欧版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Agile Warrior - F-111X (Europe)",
       "system": "PS1",
       "tags": [
@@ -1189,6 +1340,8 @@
     },
     {
       "name": "空战（欧版）（EDC）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Air Combat (Europe) (EDC)",
       "system": "PS1",
       "tags": [
@@ -1203,6 +1356,8 @@
     },
     {
       "name": "空战（欧版）（无 EDC）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Air Combat (Europe) (No EDC)",
       "system": "PS1",
       "tags": [
@@ -1217,6 +1372,7 @@
     },
     {
       "name": "火力飞行（欧版）",
+      "genre": "竞速",
       "name_en": "Air Race (Europe)",
       "system": "PS1",
       "tags": [
@@ -1231,6 +1387,8 @@
     },
     {
       "name": "Aironauts：空中竞技（欧版）（En/Fr/De）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Aironauts (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -1245,6 +1403,8 @@
     },
     {
       "name": "蛮荒争霸（欧版）（En/Fr/De）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Akuji the Heartless (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -1259,6 +1419,8 @@
     },
     {
       "name": "亚历克斯·弗格森足球经理 2001（欧版）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "Alex Ferguson's Player Manager 2001 (Europe)",
       "system": "PS1",
       "tags": [
@@ -1273,6 +1435,8 @@
     },
     {
       "name": "亚历克斯·弗格森足球经理 2002（欧版）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "Alex Ferguson's Player Manager 2002 (Europe)",
       "system": "PS1",
       "tags": [
@@ -1287,6 +1451,8 @@
     },
     {
       "name": "马术展示（法版）",
+      "genre": "体育",
+      "subgenre": "马术",
       "name_en": "Alexandra Ledermann 2 - Equitation Competition (France)",
       "system": "PS1",
       "tags": [
@@ -1301,6 +1467,8 @@
     },
     {
       "name": "神鸡阿尔弗雷德（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Alfred Chicken (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -1315,6 +1483,8 @@
     },
     {
       "name": "异型 4（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Alien Resurrection (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -1329,6 +1499,8 @@
     },
     {
       "name": "异形三部曲（欧版）（En/Fr/Es/It）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Alien Trilogy (Europe) (En,Fr,Es,It)",
       "system": "PS1",
       "tags": [
@@ -1343,6 +1515,8 @@
     },
     {
       "name": "异形三部曲（德版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Alien Trilogy (Germany)",
       "system": "PS1",
       "tags": [
@@ -1357,6 +1531,8 @@
     },
     {
       "name": "全音乐舞蹈！（意版）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "All Music Dance! (Italy)",
       "system": "PS1",
       "tags": [
@@ -1371,6 +1547,8 @@
     },
     {
       "name": "全明星运动（欧版）（第 1 张盘）",
+      "genre": "体育",
+      "subgenre": "综合运动",
       "name_en": "All Star Action (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1386,6 +1564,8 @@
     },
     {
       "name": "全明星运动（欧版）（第 2 张盘）",
+      "genre": "体育",
+      "subgenre": "综合运动",
       "name_en": "All Star Action (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1401,6 +1581,8 @@
     },
     {
       "name": "拳击（欧版）",
+      "genre": "体育",
+      "subgenre": "拳击",
       "name_en": "All Star Boxing (Europe)",
       "system": "PS1",
       "tags": [
@@ -1415,6 +1597,8 @@
     },
     {
       "name": "全明星赛车（欧版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "All Star Racing (Europe)",
       "system": "PS1",
       "tags": [
@@ -1429,6 +1613,8 @@
     },
     {
       "name": "全明星赛车 2（欧版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "All Star Racing 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -1443,6 +1629,8 @@
     },
     {
       "name": "全明星足球（欧版）（En/Fr/De/It）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "All Star Soccer (Europe) (En,Fr,De,It)",
       "system": "PS1",
       "tags": [
@@ -1457,6 +1645,8 @@
     },
     {
       "name": "全明星网球 '99（欧版）（En/Fr/De/Es/It）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "All Star Tennis '99 (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -1471,6 +1661,8 @@
     },
     {
       "name": "简单1500系列 - 网球（欧版）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "All Star Tennis (Europe)",
       "system": "PS1",
       "tags": [
@@ -1485,6 +1677,8 @@
     },
     {
       "name": "全明星网球 2000（欧版）（En/De/Es/It）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "All Star Tennis 2000 (Europe) (En,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -1499,6 +1693,8 @@
     },
     {
       "name": "全明星网球 2000（法版）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "All Star Tennis 2000 (France)",
       "system": "PS1",
       "tags": [
@@ -1513,6 +1709,8 @@
     },
     {
       "name": "全明星水上运动（欧版）",
+      "genre": "体育",
+      "subgenre": "水上运动",
       "name_en": "All Star Watersports (Europe)",
       "system": "PS1",
       "tags": [
@@ -1527,6 +1725,8 @@
     },
     {
       "name": "盟军将军（欧版）",
+      "genre": "策略",
+      "subgenre": "回合策略",
       "name_en": "Allied General (Europe)",
       "system": "PS1",
       "tags": [
@@ -1541,6 +1741,8 @@
     },
     {
       "name": "鬼屋魔影 - 独眼杰克复仇（欧版）（En/Fr/De/Es/It）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Alone in the Dark - Jack Is Back (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -1555,6 +1757,8 @@
     },
     {
       "name": "鬼屋魔影 4 - 新的噩梦（欧版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Alone in the Dark - The New Nightmare (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1570,6 +1774,8 @@
     },
     {
       "name": "鬼屋魔影 4 - 新的噩梦（欧版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Alone in the Dark - The New Nightmare (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1585,6 +1791,8 @@
     },
     {
       "name": "鬼屋魔影 4 - 新的噩梦（法版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Alone in the Dark - The New Nightmare (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1600,6 +1808,8 @@
     },
     {
       "name": "鬼屋魔影 4 - 新的噩梦（法版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Alone in the Dark - The New Nightmare (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1615,6 +1825,8 @@
     },
     {
       "name": "鬼屋魔影 4 - 新的噩梦（德版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Alone in the Dark - The New Nightmare (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1630,6 +1842,8 @@
     },
     {
       "name": "鬼屋魔影 4 - 新的噩梦（德版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Alone in the Dark - The New Nightmare (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1645,6 +1859,8 @@
     },
     {
       "name": "鬼屋魔影 4 - 新的噩梦（意版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Alone in the Dark - The New Nightmare (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1660,6 +1876,8 @@
     },
     {
       "name": "鬼屋魔影 4 - 新的噩梦（意版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Alone in the Dark - The New Nightmare (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1675,6 +1893,8 @@
     },
     {
       "name": "阿兰多拉（欧版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Alundra (Europe)",
       "system": "PS1",
       "tags": [
@@ -1689,6 +1909,8 @@
     },
     {
       "name": "阿兰多拉（法版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Alundra (France)",
       "system": "PS1",
       "tags": [
@@ -1703,6 +1925,8 @@
     },
     {
       "name": "阿兰多拉（德版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Alundra (Germany)",
       "system": "PS1",
       "tags": [
@@ -1717,6 +1941,8 @@
     },
     {
       "name": "阿兰多拉（意版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Alundra (Italy)",
       "system": "PS1",
       "tags": [
@@ -1731,6 +1957,8 @@
     },
     {
       "name": "阿兰多拉（西班牙版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Alundra (Spain)",
       "system": "PS1",
       "tags": [
@@ -1745,6 +1973,8 @@
     },
     {
       "name": "阿兰多拉 2 - 新传奇的开始（欧版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Alundra 2 - A New Legend Begins (Europe)",
       "system": "PS1",
       "tags": [
@@ -1759,6 +1989,8 @@
     },
     {
       "name": "阿兰多拉 2 - 新传奇的开始（德版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Alundra 2 - Der Beginn einer neuen Legende (Germany)",
       "system": "PS1",
       "tags": [
@@ -1773,6 +2005,8 @@
     },
     {
       "name": "阿兰多拉 2 - 新传奇的开始（法版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Alundra 2 - Une Legende Est Nee (France)",
       "system": "PS1",
       "tags": [
@@ -1787,6 +2021,8 @@
     },
     {
       "name": "神奇海洋猴精灵（欧版）（En/Fr/De/Es/It/Nl/Pt）",
+      "genre": "益智",
+      "subgenre": "逻辑解谜",
       "name_en": "Amazing Virtual Sea-Monkeys, The (Europe) (En,Fr,De,Es,It,Nl,Pt)",
       "system": "PS1",
       "tags": [
@@ -1801,6 +2037,8 @@
     },
     {
       "name": "美式桌球（欧版）",
+      "genre": "体育",
+      "subgenre": "台球",
       "name_en": "American Pool (Europe)",
       "system": "PS1",
       "tags": [
@@ -1815,6 +2053,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（德版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone - Das Testament des Forschungsreisenden (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1830,6 +2070,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（德版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone - Das Testament des Forschungsreisenden (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1845,6 +2087,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（西班牙版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone - El Legado del Explorador (Spain) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1860,6 +2104,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（西班牙版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone - El Legado del Explorador (Spain) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1875,6 +2121,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（意版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone - Il Testamento dell'Esploratore (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1890,6 +2138,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（意版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone - Il Testamento dell'Esploratore (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1905,6 +2155,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（欧版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone - The Explorer's Legacy (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1920,6 +2172,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（欧版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone - The Explorer's Legacy (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1935,6 +2189,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（法版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone, L' (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -1950,6 +2206,8 @@
     },
     {
       "name": "亚美区 - 探险家的传承（法版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Amerzone, L' (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -1965,11 +2223,12 @@
     },
     {
       "name": "模拟手柄维修测试盘（修订版）（欧版）",
+      "genre": "其他",
+      "subgenre": "工具",
       "name_en": "Analog Controller Service Disc (Revised) (Europe)",
       "system": "PS1",
       "tags": [
-        "CHD",
-        "工具"
+        "CHD"
       ],
       "dependencies": [],
       "source_url": "https://archive.org/details/ps1-psx-roms",
@@ -1980,6 +2239,8 @@
     },
     {
       "name": "安娜斯塔西娅（欧版）（En/Fr/De/Nl）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Anastasia (Europe) (En,Fr,De,Nl)",
       "system": "PS1",
       "tags": [
@@ -1994,6 +2255,8 @@
     },
     {
       "name": "明星大赛（欧版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Andretti Racing (Europe)",
       "system": "PS1",
       "tags": [
@@ -2008,6 +2271,8 @@
     },
     {
       "name": "明星大赛（德版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Andretti Racing (Germany)",
       "system": "PS1",
       "tags": [
@@ -2022,6 +2287,8 @@
     },
     {
       "name": "动物足球（欧版）（En/Fr/De）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Animal Football (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -2036,6 +2303,8 @@
     },
     {
       "name": "动物方块 - 拯救它们（欧版）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Animal Snap - Rescue Them 2 by 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -2050,6 +2319,8 @@
     },
     {
       "name": "安娜库尔尼科娃的扣杀球场（欧版）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "Anna Kournikova's Smash Court Tennis (Europe)",
       "system": "PS1",
       "tags": [
@@ -2064,6 +2335,8 @@
     },
     {
       "name": "捉猴啦（欧版）（试玩版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Ape Escape (Europe) (Demo)",
       "system": "PS1",
       "tags": [
@@ -2079,6 +2352,8 @@
     },
     {
       "name": "启示录（欧版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Apocalypse (Europe)",
       "system": "PS1",
       "tags": [
@@ -2093,6 +2368,8 @@
     },
     {
       "name": "启示录（法版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Apocalypse (France)",
       "system": "PS1",
       "tags": [
@@ -2107,6 +2384,8 @@
     },
     {
       "name": "启示录（德版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Apocalypse (Germany)",
       "system": "PS1",
       "tags": [
@@ -2121,6 +2400,8 @@
     },
     {
       "name": "GT摩托艇（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "竞速",
+      "subgenre": "水上竞速",
       "name_en": "Aqua GT (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -2135,6 +2416,7 @@
     },
     {
       "name": "潜水员的假日（欧版）",
+      "genre": "模拟",
       "name_en": "Aquanaut's Holiday (Europe)",
       "system": "PS1",
       "tags": [
@@ -2149,6 +2431,8 @@
     },
     {
       "name": "街机派对合集（欧版／澳版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Arcade Party Pak (Europe, Australia)",
       "system": "PS1",
       "tags": [
@@ -2163,6 +2447,8 @@
     },
     {
       "name": "街机Hits - 雅达利收藏 1（欧版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Arcade's Greatest Hits - The Atari Collection 1 (Europe)",
       "system": "PS1",
       "tags": [
@@ -2177,6 +2463,8 @@
     },
     {
       "name": "街机Hits - 雅达利收藏 2（欧版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Arcade's Greatest Hits - The Atari Collection 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -2191,6 +2479,8 @@
     },
     {
       "name": "街机Hits - 中途收藏 2（欧版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Arcade's Greatest Hits - The Midway Collection 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -2205,6 +2495,8 @@
     },
     {
       "name": "3D台球（欧版）",
+      "genre": "体育",
+      "subgenre": "台球",
       "name_en": "Archer Maclean's 3D Pool (Europe)",
       "system": "PS1",
       "tags": [
@@ -2219,6 +2511,8 @@
     },
     {
       "name": "51区（欧版）（En/Fr/De/Es）（v1.0）",
+      "genre": "射击",
+      "subgenre": "光枪射击",
       "name_en": "Area 51 (Europe) (En,Fr,De,Es) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -2233,6 +2527,8 @@
     },
     {
       "name": "51 区（欧版）（En/Fr/De/Es）（v1.1）",
+      "genre": "射击",
+      "subgenre": "光枪射击",
       "name_en": "Area 51 (Europe) (En,Fr,De,Es) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -2247,6 +2543,8 @@
     },
     {
       "name": "时之方舟（欧版）（En/Fr/De/Es/It）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Ark of Time (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2261,6 +2559,8 @@
     },
     {
       "name": "装甲核心（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "机甲动作",
       "name_en": "Armored Core (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2275,6 +2575,8 @@
     },
     {
       "name": "装甲兵器（欧版）（En/Fr/Es/It）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Armorines - Project S.W.A.R.M. (Europe) (En,Fr,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2289,6 +2591,8 @@
     },
     {
       "name": "装甲兵器（德版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Armorines - Project S.W.A.R.M. (Germany)",
       "system": "PS1",
       "tags": [
@@ -2303,6 +2607,8 @@
     },
     {
       "name": "玩具军人 - 空中突袭（欧版）（En/Es/It）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Army Men - Air Attack (Europe) (En,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2317,6 +2623,8 @@
     },
     {
       "name": "玩具军人 - 空中突袭（欧版）（En/Fr/De）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Army Men - Air Attack (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -2331,6 +2639,8 @@
     },
     {
       "name": "玩具军人 - 空中突袭 2（欧版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Army Men - Air Attack 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -2345,6 +2655,8 @@
     },
     {
       "name": "玩具军人 - 空中突袭 2（德版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Army Men - Air Attack 2 (Germany)",
       "system": "PS1",
       "tags": [
@@ -2359,6 +2671,8 @@
     },
     {
       "name": "玩具军人 - 空中突袭 2（意版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Army Men - Air Attack 2 (Italy)",
       "system": "PS1",
       "tags": [
@@ -2373,6 +2687,8 @@
     },
     {
       "name": "玩具兵人 - 世界大战 - 海陆空（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Land, Sea, Air (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2387,6 +2703,8 @@
     },
     {
       "name": "玩具兵人 - 世界大战 - 最后前线（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Lock 'n' Load (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2401,6 +2719,8 @@
     },
     {
       "name": "玩具军人 - 绿流氓（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Omega Soldier (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2415,6 +2735,8 @@
     },
     {
       "name": "玩具军人 - 世界大战（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Operation Meltdown (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2429,6 +2751,8 @@
     },
     {
       "name": "玩具兵人 - 英雄军士（欧版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Sarge's Heroes (Europe)",
       "system": "PS1",
       "tags": [
@@ -2443,6 +2767,8 @@
     },
     {
       "name": "玩具兵人 - 英雄军士（法版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Sarge's Heroes (France)",
       "system": "PS1",
       "tags": [
@@ -2457,6 +2783,8 @@
     },
     {
       "name": "玩具兵人 - 英雄军士（德版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Sarge's Heroes (Germany)",
       "system": "PS1",
       "tags": [
@@ -2471,6 +2799,8 @@
     },
     {
       "name": "玩具兵人 - 英雄军士（意版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Sarge's Heroes (Italy)",
       "system": "PS1",
       "tags": [
@@ -2485,6 +2815,8 @@
     },
     {
       "name": "玩具兵人 - 英雄军士（西班牙版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Sarge's Heroes (Spain)",
       "system": "PS1",
       "tags": [
@@ -2499,6 +2831,8 @@
     },
     {
       "name": "玩具兵人 - 英雄军士 2（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Sarge's Heroes 2 (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2513,6 +2847,8 @@
     },
     {
       "name": "玩具兵人 - 世界大战 - 团队进攻（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men - Team Assault (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2527,6 +2863,8 @@
     },
     {
       "name": "玩具兵人 3D（欧版）（En/Fr/De）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Army Men 3D (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -2541,6 +2879,7 @@
     },
     {
       "name": "星河战队（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
       "name_en": "Assault (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2555,6 +2894,8 @@
     },
     {
       "name": "攻击炮塔（欧版）",
+      "genre": "射击",
+      "subgenre": "载具射击",
       "name_en": "Assault Rigs (Europe)",
       "system": "PS1",
       "tags": [
@@ -2569,6 +2910,8 @@
     },
     {
       "name": "高卢奇兵之勇士斗恺撒（欧版）（Es/Sv/No）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Asterix & Obelix Take On Caesar (Europe) (Es,Sv,No)",
       "system": "PS1",
       "tags": [
@@ -2583,6 +2926,8 @@
     },
     {
       "name": "高卢奇兵之勇士斗恺撒（欧版）（Fr/De/Nl）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Asterix & Obelix Take On Caesar (Europe) (Fr,De,Nl)",
       "system": "PS1",
       "tags": [
@@ -2597,6 +2942,8 @@
     },
     {
       "name": "高卢奇兵之勇士斗恺撒（欧版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Asterix & Obelix Take On Caesar (Europe)",
       "system": "PS1",
       "tags": [
@@ -2611,6 +2958,8 @@
     },
     {
       "name": "阿斯泰利克斯历险记（欧版）（De/Es/It）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Asterix (Europe) (De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2625,6 +2974,8 @@
     },
     {
       "name": "阿斯泰利克斯历险记（欧版）（En/Fr/De/Nl）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Asterix (Europe) (En,Fr,De,Nl)",
       "system": "PS1",
       "tags": [
@@ -2639,6 +2990,8 @@
     },
     {
       "name": "阿斯泰利克斯历险记（欧版）（En/Fr/Es/It）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Asterix (Europe) (En,Fr,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2653,6 +3006,8 @@
     },
     {
       "name": "高卢奇兵历险记 - 超级疯狂（欧版）（En/Fr/De/Es/It/Nl）（试玩版）",
+      "genre": "休闲",
+      "subgenre": "派对",
       "name_en": "Asterix - Mega Madness (Europe) (En,Fr,De,Es,It,Nl) (Demo)",
       "system": "PS1",
       "tags": [
@@ -2668,6 +3023,8 @@
     },
     {
       "name": "太空殒石歼灭战（欧版）",
+      "genre": "射击",
+      "subgenre": "多向射击",
       "name_en": "Asteroids (Europe)",
       "system": "PS1",
       "tags": [
@@ -2682,6 +3039,8 @@
     },
     {
       "name": "太空殒石歼灭战（法版）",
+      "genre": "射击",
+      "subgenre": "多向射击",
       "name_en": "Asteroids (France)",
       "system": "PS1",
       "tags": [
@@ -2696,6 +3055,8 @@
     },
     {
       "name": "太空殒石歼灭战（德版）",
+      "genre": "射击",
+      "subgenre": "多向射击",
       "name_en": "Asteroids (Germany)",
       "system": "PS1",
       "tags": [
@@ -2710,6 +3071,8 @@
     },
     {
       "name": "太空殒石歼灭战（意版）",
+      "genre": "射击",
+      "subgenre": "多向射击",
       "name_en": "Asteroids (Italy)",
       "system": "PS1",
       "tags": [
@@ -2724,6 +3087,8 @@
     },
     {
       "name": "雅达利周年纪念版终极版（欧版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Atari Anniversary Edition Redux (Europe)",
       "system": "PS1",
       "tags": [
@@ -2738,6 +3103,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（德版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - Das sagenhafte Abenteuer (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -2753,6 +3120,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（德版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - Das sagenhafte Abenteuer (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -2768,6 +3137,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（德版）（第 3 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - Das sagenhafte Abenteuer (Germany) (Disc 3)",
       "system": "PS1",
       "tags": [
@@ -2783,6 +3154,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（法版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - Secrets d'Un Monde Oublie (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -2798,6 +3171,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（法版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - Secrets d'Un Monde Oublie (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -2813,6 +3188,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（法版）（第 3 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - Secrets d'Un Monde Oublie (France) (Disc 3)",
       "system": "PS1",
       "tags": [
@@ -2828,6 +3205,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（意版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - Segreti d'Un Mondo Perduto (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -2843,6 +3222,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（意版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - Segreti d'Un Mondo Perduto (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -2858,6 +3239,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（意版）（第 3 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - Segreti d'Un Mondo Perduto (Italy) (Disc 3)",
       "system": "PS1",
       "tags": [
@@ -2873,6 +3256,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的帝国（欧版）（En/Fr/De）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Atlantis - The Lost Continent (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -2887,6 +3272,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（欧版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - The Lost Tales (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -2902,6 +3289,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（欧版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - The Lost Tales (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -2917,6 +3306,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（欧版）（第 3 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - The Lost Tales (Europe) (Disc 3)",
       "system": "PS1",
       "tags": [
@@ -2932,6 +3323,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（欧版）（En/Es/Nl/Sv）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - The Lost Tales (Europe) (En,Es,Nl,Sv) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -2947,6 +3340,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（欧版）（En/Es/Nl/Sv）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - The Lost Tales (Europe) (En,Es,Nl,Sv) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -2962,6 +3357,8 @@
     },
     {
       "name": "亚特兰蒂斯 - 失落的传说（欧版）（En/Es/Nl/Sv）（第 3 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Atlantis - The Lost Tales (Europe) (En,Es,Nl,Sv) (Disc 3)",
       "system": "PS1",
       "tags": [
@@ -2977,6 +3374,7 @@
     },
     {
       "name": "外星人的反击（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
       "name_en": "Attack of the Saucerman (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -2991,6 +3389,8 @@
     },
     {
       "name": "王牌大间谍弹子球（欧版）（En/Fr/De）",
+      "genre": "休闲",
+      "subgenre": "弹珠",
       "name_en": "Austin Powers Pinball (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -3005,6 +3405,8 @@
     },
     {
       "name": "自动毁灭装置（欧版）（En/Fr/De/Es/Sv）",
+      "genre": "射击",
+      "subgenre": "载具射击",
       "name_en": "Auto Destruct (Europe) (En,Fr,De,Es,Sv)",
       "system": "PS1",
       "tags": [
@@ -3019,6 +3421,8 @@
     },
     {
       "name": "高速公路狂飙 2（德版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Autobahn Raser II (Germany)",
       "system": "PS1",
       "tags": [
@@ -3033,6 +3437,8 @@
     },
     {
       "name": "赛车特辑 98（德版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Autorennen Spezial '98 (Germany)",
       "system": "PS1",
       "tags": [
@@ -3047,6 +3453,8 @@
     },
     {
       "name": "1996 年秋季与圣诞新作选集（欧版）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Autumn-Christmas Releases '96 (Europe)",
       "system": "PS1",
       "tags": [
@@ -3060,6 +3468,8 @@
     },
     {
       "name": "埃尔顿·塞纳卡丁车对决（欧版）",
+      "genre": "竞速",
+      "subgenre": "卡丁车",
       "name_en": "Ayrton Senna Kart Duel (Europe)",
       "system": "PS1",
       "tags": [
@@ -3074,6 +3484,8 @@
     },
     {
       "name": "埃尔顿·塞纳卡丁车对决 2（欧版）",
+      "genre": "竞速",
+      "subgenre": "卡丁车",
       "name_en": "Ayrton Senna Kart Duel 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -3088,6 +3500,8 @@
     },
     {
       "name": "阿兹特克 - 黄金城之心的诅咒（欧版）（En/Nl）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Aztec - The Curse in the Heart of the City of Gold (Europe) (En,Nl)",
       "system": "PS1",
       "tags": [
@@ -3102,6 +3516,8 @@
     },
     {
       "name": "阿兹特克 - 黄金城之心的诅咒（欧版）（Es/It）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Aztec - The Curse in the Heart of the City of Gold (Europe) (Es,It)",
       "system": "PS1",
       "tags": [
@@ -3116,6 +3532,8 @@
     },
     {
       "name": "阿兹特克 - 黄金城之心的诅咒（欧版）（Fr/De）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Aztec - The Curse in the Heart of the City of Gold (Europe) (Fr,De)",
       "system": "PS1",
       "tags": [
@@ -3130,6 +3548,8 @@
     },
     {
       "name": "魔物之塔（欧版）（En/Fr/De）",
+      "genre": "角色扮演",
+      "subgenre": "地牢探索",
       "name_en": "Azure Dreams (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -3144,6 +3564,8 @@
     },
     {
       "name": "异界入侵（欧版）（En/Es/It）",
+      "genre": "射击",
+      "subgenre": "多向射击",
       "name_en": "B-Movie (Europe) (En,Es,It)",
       "system": "PS1",
       "tags": [
@@ -3158,6 +3580,8 @@
     },
     {
       "name": "异界入侵（德版）",
+      "genre": "射击",
+      "subgenre": "多向射击",
       "name_en": "B-Movie (Germany)",
       "system": "PS1",
       "tags": [
@@ -3172,6 +3596,8 @@
     },
     {
       "name": "菲利克斯猫网球（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "Baby Felix Tennis (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -3186,6 +3612,8 @@
     },
     {
       "name": "Baby Universe：音乐可视化（欧版）",
+      "genre": "休闲",
+      "subgenre": "互动娱乐",
       "name_en": "Baby Universe (Europe)",
       "system": "PS1",
       "tags": [
@@ -3200,6 +3628,8 @@
     },
     {
       "name": "光头乐园（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Baldies (Europe)",
       "system": "PS1",
       "tags": [
@@ -3214,6 +3644,8 @@
     },
     {
       "name": "室内足球（欧版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "BallBlazer Champions (Europe)",
       "system": "PS1",
       "tags": [
@@ -3228,6 +3660,8 @@
     },
     {
       "name": "室内足球（德版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "BallBlazer Champions (Germany)",
       "system": "PS1",
       "tags": [
@@ -3242,6 +3676,8 @@
     },
     {
       "name": "室内足球（意版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "BallBlazer Champions (Italy)",
       "system": "PS1",
       "tags": [
@@ -3256,6 +3692,8 @@
     },
     {
       "name": "室内足球（西班牙版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "BallBlazer Champions (Spain)",
       "system": "PS1",
       "tags": [
@@ -3270,6 +3708,8 @@
     },
     {
       "name": "围城之战 - 混沌城堡（欧版）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Ballerburg (Europe)",
       "system": "PS1",
       "tags": [
@@ -3284,6 +3724,8 @@
     },
     {
       "name": "围城之战 - 混沌城堡（德版）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Ballerburg (Germany)",
       "system": "PS1",
       "tags": [
@@ -3298,6 +3740,8 @@
     },
     {
       "name": "气球方块（欧版）（En/Fr/De）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Ballistic (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -3312,6 +3756,8 @@
     },
     {
       "name": "断剑 - 圣堂武士之谜（德版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Baphomets Fluch (Germany)",
       "system": "PS1",
       "tags": [
@@ -3326,6 +3772,8 @@
     },
     {
       "name": "断剑 2 - 烟镜（德版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Baphomets Fluch II - Die Spiegel der Finsternis (Germany)",
       "system": "PS1",
       "tags": [
@@ -3340,6 +3788,8 @@
     },
     {
       "name": "芭比 - 探险者（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Barbie - Aventuriere (France)",
       "system": "PS1",
       "tags": [
@@ -3354,6 +3804,8 @@
     },
     {
       "name": "芭比 - 探险者（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Barbie - Esploratrice (Italy)",
       "system": "PS1",
       "tags": [
@@ -3368,6 +3820,8 @@
     },
     {
       "name": "芭比 - 探险者（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Barbie - Explorer (Europe)",
       "system": "PS1",
       "tags": [
@@ -3382,6 +3836,8 @@
     },
     {
       "name": "芭比 - 探险者（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Barbie - Explorer (Germany)",
       "system": "PS1",
       "tags": [
@@ -3396,6 +3852,8 @@
     },
     {
       "name": "芭比 - 探险者（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Barbie - Explorer (Spain)",
       "system": "PS1",
       "tags": [
@@ -3410,6 +3868,8 @@
     },
     {
       "name": "足球经理 2000（西班牙版）（Es/Ca）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "Barca Manager 2000 (Spain) (Es,Ca)",
       "system": "PS1",
       "tags": [
@@ -3424,6 +3884,8 @@
     },
     {
       "name": "蝙蝠侠与罗宾（欧版）（En/Fr/De/Es）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Batman & Robin (Europe) (En,Fr,De,Es)",
       "system": "PS1",
       "tags": [
@@ -3438,6 +3900,8 @@
     },
     {
       "name": "蝙蝠侠与罗宾（意版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Batman & Robin (Italy)",
       "system": "PS1",
       "tags": [
@@ -3452,6 +3916,8 @@
     },
     {
       "name": "蝙蝠侠 - 高谭市赛车（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Batman - Gotham City Racer (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -3466,6 +3932,8 @@
     },
     {
       "name": "未来蝙蝠侠 - 小丑归来（欧版）（En/Fr/De）",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "name_en": "Batman of the Future - Return of the Joker (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -3480,6 +3948,8 @@
     },
     {
       "name": "斗神传（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Battle Arena Toshinden (Europe)",
       "system": "PS1",
       "tags": [
@@ -3494,6 +3964,8 @@
     },
     {
       "name": "斗神传 2（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Battle Arena Toshinden 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -3508,6 +3980,8 @@
     },
     {
       "name": "斗神传 3（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Battle Arena Toshinden 3 (Europe)",
       "system": "PS1",
       "tags": [
@@ -3522,6 +3996,8 @@
     },
     {
       "name": "战斗前线（欧版）（En/Fr/De）",
+      "genre": "策略",
+      "subgenre": "回合策略",
       "name_en": "Battle Stations (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -3536,6 +4012,8 @@
     },
     {
       "name": "战斗运动（欧版）",
+      "genre": "体育",
+      "subgenre": "综合运动",
       "name_en": "BattleSport (Europe)",
       "system": "PS1",
       "tags": [
@@ -3550,6 +4028,8 @@
     },
     {
       "name": "坦克大战 - 攻击全世界（欧版）（En/Es/It）",
+      "genre": "射击",
+      "subgenre": "载具射击",
       "name_en": "BattleTanx - Global Assault (Europe) (En,Es,It)",
       "system": "PS1",
       "tags": [
@@ -3564,6 +4044,8 @@
     },
     {
       "name": "坦克大战 - 攻击全世界（欧版）（En/Fr/De）",
+      "genre": "射击",
+      "subgenre": "载具射击",
       "name_en": "BattleTanx - Global Assault (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -3578,6 +4060,8 @@
     },
     {
       "name": "沙滩排球（欧版）（En/Fr/De/Es/It）",
+      "genre": "体育",
+      "subgenre": "排球",
       "name_en": "Beach Volleyball (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -3592,6 +4076,8 @@
     },
     {
       "name": "超能勇士（欧版）（En/Fr/De/Es/It）（试玩版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Beast Wars - Transformers (Europe) (En,Fr,De,Es,It) (Demo)",
       "system": "PS1",
       "tags": [
@@ -3607,6 +4093,8 @@
     },
     {
       "name": "超能勇士（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Beast Wars - Transformers (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -3621,6 +4109,8 @@
     },
     {
       "name": "格斗游戏特辑（德版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Beat-Em-Up Speziale (Germany)",
       "system": "PS1",
       "tags": [
@@ -3634,6 +4124,8 @@
     },
     {
       "name": "狂热节拍（欧版）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Beatmania (Europe)",
       "system": "PS1",
       "tags": [
@@ -3648,6 +4140,8 @@
     },
     {
       "name": "Bedlam：机甲乱战（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "射击",
+      "subgenre": "多向射击",
       "name_en": "Bedlam (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -3662,6 +4156,8 @@
     },
     {
       "name": "精选恐怖游戏试玩合集（欧版）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Best Horror Games Ever Demo (Europe)",
       "system": "PS1",
       "tags": [
@@ -3675,6 +4171,8 @@
     },
     {
       "name": "精选体育游戏合集（欧版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Best Sports Games Ever (Europe)",
       "system": "PS1",
       "tags": [
@@ -3688,6 +4186,8 @@
     },
     {
       "name": "陀螺战记（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "name_en": "Beyblade (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -3702,6 +4202,8 @@
     },
     {
       "name": "大空军（欧版）（En/Fr/De/Sv）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Big Air (Europe) (En,Fr,De,Sv)",
       "system": "PS1",
       "tags": [
@@ -3716,6 +4218,8 @@
     },
     {
       "name": "钓大鱼（欧版）（En/Fr/De/Es/It）",
+      "genre": "体育",
+      "subgenre": "钓鱼",
       "name_en": "Big Bass Fishing (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -3730,6 +4234,8 @@
     },
     {
       "name": "大保龄球（欧版）（En/De/It）",
+      "genre": "体育",
+      "subgenre": "保龄球",
       "name_en": "Big Strike Bowling (Europe) (En,De,It)",
       "system": "PS1",
       "tags": [
@@ -3744,6 +4250,8 @@
     },
     {
       "name": "生化战士（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Bio F.R.E.A.K.S. (Europe)",
       "system": "PS1",
       "tags": [
@@ -3758,6 +4266,8 @@
     },
     {
       "name": "徐徐大作战（欧版）",
+      "genre": "休闲",
+      "subgenre": "派对",
       "name_en": "Bishi Bashi Special (Europe)",
       "system": "PS1",
       "tags": [
@@ -3772,6 +4282,8 @@
     },
     {
       "name": "黑暗堕落（欧版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Black Dawn (Europe)",
       "system": "PS1",
       "tags": [
@@ -3786,6 +4298,8 @@
     },
     {
       "name": "战斗陀螺 - Bey剑（欧版）",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "name_en": "Blade (Europe)",
       "system": "PS1",
       "tags": [
@@ -3800,6 +4314,8 @@
     },
     {
       "name": "战斗陀螺 - Bey剑（法版）",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "name_en": "Blade (France)",
       "system": "PS1",
       "tags": [
@@ -3814,6 +4330,8 @@
     },
     {
       "name": "战斗陀螺 - Bey剑（德版）",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "name_en": "Blade (Germany)",
       "system": "PS1",
       "tags": [
@@ -3828,6 +4346,8 @@
     },
     {
       "name": "机器头（欧版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Blam! Machinehead (Europe)",
       "system": "PS1",
       "tags": [
@@ -3842,6 +4362,8 @@
     },
     {
       "name": "机器头（法版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Blam! Machinehead (France)",
       "system": "PS1",
       "tags": [
@@ -3856,6 +4378,8 @@
     },
     {
       "name": "机器头（德版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Blam! Machinehead (Germany)",
       "system": "PS1",
       "tags": [
@@ -3870,6 +4394,8 @@
     },
     {
       "name": "爆破（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "name_en": "Blast Chamber (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -3884,6 +4410,8 @@
     },
     {
       "name": "爆炸半径（欧版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Blast Radius (Europe)",
       "system": "PS1",
       "tags": [
@@ -3898,6 +4426,8 @@
     },
     {
       "name": "超惑星战记（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Blaster Master - Blasting Again (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -3912,6 +4442,8 @@
     },
     {
       "name": "布雷斯特（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Blasto (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -3926,6 +4458,7 @@
     },
     {
       "name": "光与刀 - 永恒的使命（欧版）",
+      "genre": "角色扮演",
       "name_en": "Blaze & Blade - Eternal Quest (Europe)",
       "system": "PS1",
       "tags": [
@@ -3940,6 +4473,7 @@
     },
     {
       "name": "光与刀 - 永恒的使命（德版）",
+      "genre": "角色扮演",
       "name_en": "Blaze & Blade - Eternal Quest (Germany)",
       "system": "PS1",
       "tags": [
@@ -3954,6 +4488,8 @@
     },
     {
       "name": "雷龙（欧版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Blazing Dragons (Europe)",
       "system": "PS1",
       "tags": [
@@ -3968,6 +4504,8 @@
     },
     {
       "name": "雷龙（法版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Blazing Dragons (France)",
       "system": "PS1",
       "tags": [
@@ -3982,6 +4520,8 @@
     },
     {
       "name": "雷龙（德版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Blazing Dragons (Germany)",
       "system": "PS1",
       "tags": [
@@ -3996,6 +4536,7 @@
     },
     {
       "name": "棋牌方块（欧版）",
+      "genre": "益智",
       "name_en": "Block Buster (Europe)",
       "system": "PS1",
       "tags": [
@@ -4010,6 +4551,8 @@
     },
     {
       "name": "打墙（欧版）",
+      "genre": "益智",
+      "subgenre": "打砖块",
       "name_en": "Blockids (Europe)",
       "system": "PS1",
       "tags": [
@@ -4024,6 +4567,8 @@
     },
     {
       "name": "Blood Lines：血脉（欧版）（En/Fr/De/Es/It）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Blood Lines (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -4038,6 +4583,8 @@
     },
     {
       "name": "血兆 - 凯恩的遗产（欧版）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Blood Omen - Legacy of Kain (Europe)",
       "system": "PS1",
       "tags": [
@@ -4052,6 +4599,8 @@
     },
     {
       "name": "血兆 - 凯恩的遗产（法版）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Blood Omen - Legacy of Kain (France)",
       "system": "PS1",
       "tags": [
@@ -4066,6 +4615,8 @@
     },
     {
       "name": "血兆 - 凯恩的遗产（德版）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Blood Omen - Legacy of Kain (Germany)",
       "system": "PS1",
       "tags": [
@@ -4080,6 +4631,8 @@
     },
     {
       "name": "血腥咆哮（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Bloody Roar - Hyper Beast Duel (Europe)",
       "system": "PS1",
       "tags": [
@@ -4094,6 +4647,8 @@
     },
     {
       "name": "兽化格斗：超兽决斗（德版）（试玩版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Bloody Roar - Hyper Beast Duel (Germany) (Demo)",
       "system": "PS1",
       "tags": [
@@ -4109,6 +4664,8 @@
     },
     {
       "name": "血腥咆哮 2（欧版）（试玩版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Bloody Roar 2 - Bringer of the New Age (Europe) (Demo)",
       "system": "PS1",
       "tags": [
@@ -4124,6 +4681,8 @@
     },
     {
       "name": "血腥咆哮 2（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Bloody Roar 2 - Bringer of the New Age (Europe)",
       "system": "PS1",
       "tags": [
@@ -4138,6 +4697,8 @@
     },
     {
       "name": "巴布工程师（法版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Bob le Bricoleur - Reparer C'est Gagne! (France)",
       "system": "PS1",
       "tags": [
@@ -4152,6 +4713,8 @@
     },
     {
       "name": "巴布工程师（欧版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Bob the Builder - Can We Fix It (Europe)",
       "system": "PS1",
       "tags": [
@@ -4166,6 +4729,8 @@
     },
     {
       "name": "炸弹人（欧版）",
+      "genre": "动作",
+      "subgenre": "迷宫动作",
       "name_en": "Bomberman (Europe)",
       "system": "PS1",
       "tags": [
@@ -4180,6 +4745,8 @@
     },
     {
       "name": "炸弹人 - 梦幻竞速（欧版）（En/Fr/De/Es）",
+      "genre": "竞速",
+      "subgenre": "卡丁车",
       "name_en": "Bomberman Fantasy Race (Europe) (En,Fr,De,Es)",
       "system": "PS1",
       "tags": [
@@ -4194,6 +4761,8 @@
     },
     {
       "name": "炸弹人世界（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "迷宫动作",
       "name_en": "Bomberman World (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -4208,6 +4777,8 @@
     },
     {
       "name": "轰炸岛屿（欧版）",
+      "genre": "益智",
+      "subgenre": "逻辑解谜",
       "name_en": "Bombing Islands, The (Europe)",
       "system": "PS1",
       "tags": [
@@ -4222,6 +4793,8 @@
     },
     {
       "name": "断剑 2 - 烟镜（法版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Boucliers de Quetzalcoatl, Les - Les Chevaliers de Baphomet II (France)",
       "system": "PS1",
       "tags": [
@@ -4236,6 +4809,8 @@
     },
     {
       "name": "拳击王 2000（德版）",
+      "genre": "体育",
+      "subgenre": "拳击",
       "name_en": "Box Champions 2000 (Germany)",
       "system": "PS1",
       "tags": [
@@ -4250,6 +4825,8 @@
     },
     {
       "name": "拳击王 2001（德版）",
+      "genre": "体育",
+      "subgenre": "拳击",
       "name_en": "Box Champions 2001 (Germany)",
       "system": "PS1",
       "tags": [
@@ -4264,6 +4841,8 @@
     },
     {
       "name": "拳击王（德版）",
+      "genre": "体育",
+      "subgenre": "拳击",
       "name_en": "Box-Champions (Germany)",
       "system": "PS1",
       "tags": [
@@ -4278,6 +4857,8 @@
     },
     {
       "name": "布拉马力量（欧版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Brahma Force (Europe)",
       "system": "PS1",
       "tags": [
@@ -4292,6 +4873,8 @@
     },
     {
       "name": "贝兹（欧版）（En/Fr/De/Es/It）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Bratz - Dress Up, Get Down and Be a Bratz Superstar! (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -4306,6 +4889,8 @@
     },
     {
       "name": "打砖块（欧版）（En/Fr/De/It）",
+      "genre": "益智",
+      "subgenre": "打砖块",
       "name_en": "Break Out (Europe) (En,Fr,De,It)",
       "system": "PS1",
       "tags": [
@@ -4320,6 +4905,8 @@
     },
     {
       "name": "破发网球（欧版）（En/Fr）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "Break Point (Europe) (En,Fr)",
       "system": "PS1",
       "tags": [
@@ -4334,6 +4921,8 @@
     },
     {
       "name": "龙战士 3（欧版）",
+      "genre": "角色扮演",
+      "subgenre": "回合制角色扮演",
       "name_en": "Breath of Fire III (Europe)",
       "system": "PS1",
       "tags": [
@@ -4348,6 +4937,8 @@
     },
     {
       "name": "龙战士 3（法版）",
+      "genre": "角色扮演",
+      "subgenre": "回合制角色扮演",
       "name_en": "Breath of Fire III (France)",
       "system": "PS1",
       "tags": [
@@ -4362,6 +4953,8 @@
     },
     {
       "name": "龙战士 3（德版）",
+      "genre": "角色扮演",
+      "subgenre": "回合制角色扮演",
       "name_en": "Breath of Fire III (Germany)",
       "system": "PS1",
       "tags": [
@@ -4376,6 +4969,8 @@
     },
     {
       "name": "龙战士 4（欧版）",
+      "genre": "角色扮演",
+      "subgenre": "回合制角色扮演",
       "name_en": "Breath of Fire IV (Europe)",
       "system": "PS1",
       "tags": [
@@ -4390,6 +4985,8 @@
     },
     {
       "name": "布赖恩板球（欧版）",
+      "genre": "体育",
+      "subgenre": "板球",
       "name_en": "Brian Lara Cricket (Europe)",
       "system": "PS1",
       "tags": [
@@ -4404,6 +5001,8 @@
     },
     {
       "name": "德军总部（欧版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Broken Helix (Europe)",
       "system": "PS1",
       "tags": [
@@ -4418,6 +5017,8 @@
     },
     {
       "name": "德军总部（德版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Broken Helix (Germany)",
       "system": "PS1",
       "tags": [
@@ -4432,6 +5033,8 @@
     },
     {
       "name": "断剑 - 圣堂武士之谜（西班牙版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Broken Sword - La Leyenda de los Templarios (Spain)",
       "system": "PS1",
       "tags": [
@@ -4446,6 +5049,8 @@
     },
     {
       "name": "断剑 - 圣堂武士之谜（欧版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Broken Sword - The Shadow of the Templars (Europe)",
       "system": "PS1",
       "tags": [
@@ -4460,6 +5065,8 @@
     },
     {
       "name": "断剑 2 - 烟镜（意版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Broken Sword II - La Profezia dei Maya (Italy)",
       "system": "PS1",
       "tags": [
@@ -4474,6 +5081,8 @@
     },
     {
       "name": "断剑 2 - 烟镜（西班牙版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Broken Sword II - Las Fuerzas del Mal (Spain)",
       "system": "PS1",
       "tags": [
@@ -4488,6 +5097,8 @@
     },
     {
       "name": "断剑 2 - 烟镜（欧版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Broken Sword II - The Smoking Mirror (Europe)",
       "system": "PS1",
       "tags": [
@@ -4502,6 +5113,8 @@
     },
     {
       "name": "Brunswick 职业保龄球巡回赛（欧版）",
+      "genre": "体育",
+      "subgenre": "保龄球",
       "name_en": "Brunswick Circuit Pro Bowling (Europe)",
       "system": "PS1",
       "tags": [
@@ -4516,6 +5129,8 @@
     },
     {
       "name": "Brunswick 职业保龄球巡回赛 2（欧版）",
+      "genre": "体育",
+      "subgenre": "保龄球",
       "name_en": "Brunswick Circuit Pro Bowling 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -4530,6 +5145,8 @@
     },
     {
       "name": "泡泡龙 - 彩虹岛（欧版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Bubble Bobble also featuring Rainbow Islands (Europe)",
       "system": "PS1",
       "tags": [
@@ -4544,6 +5161,8 @@
     },
     {
       "name": "大笨猫 3D（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Bubsy 3D - Furbitten Planet (Europe)",
       "system": "PS1",
       "tags": [
@@ -4558,6 +5177,8 @@
     },
     {
       "name": "团队遥控赛车（欧版）（En/Fr/De/Es/It/Pt）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Buggy (Europe) (En,Fr,De,Es,It,Pt)",
       "system": "PS1",
       "tags": [
@@ -4572,6 +5193,7 @@
     },
     {
       "name": "骑虫者国王的比赛（欧版）",
+      "genre": "竞速",
       "name_en": "Bugriders - The Race of Kings (Europe)",
       "system": "PS1",
       "tags": [
@@ -4586,6 +5208,8 @@
     },
     {
       "name": "兔八哥和塔兹 - 时间之旅（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Bugs Bunny & Taz - Time Busters (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -4600,6 +5224,8 @@
     },
     {
       "name": "兔八哥 - 时空历险记（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Bugs Bunny - Lost in Time (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -4614,6 +5240,8 @@
     },
     {
       "name": "德甲 2000：足球经理（德版）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "Bundesliga 2000 - Der Fussball-Manager (Germany)",
       "system": "PS1",
       "tags": [
@@ -4628,6 +5256,8 @@
     },
     {
       "name": "联盟明星赛 2000（德版）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "Bundesliga Stars 2000 (Germany)",
       "system": "PS1",
       "tags": [
@@ -4642,6 +5272,8 @@
     },
     {
       "name": "联盟足球之星 2001（德版）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "Bundesliga Stars 2001 (Germany)",
       "system": "PS1",
       "tags": [
@@ -4656,6 +5288,8 @@
     },
     {
       "name": "热力赛车（欧版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Burning Road (Europe)",
       "system": "PS1",
       "tags": [
@@ -4670,6 +5304,8 @@
     },
     {
       "name": "花式滑水（欧版）（En/Fr/De）",
+      "genre": "体育",
+      "subgenre": "水上运动",
       "name_en": "BursTrick - Wake Boarding!! (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -4684,6 +5320,8 @@
     },
     {
       "name": "武士道之刃（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Bushido Blade (Europe)",
       "system": "PS1",
       "tags": [
@@ -4698,6 +5336,8 @@
     },
     {
       "name": "纵情跳跃（欧版）（En/Fr/De/Es/It）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Bust-A-Groove (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -4712,6 +5352,8 @@
     },
     {
       "name": "泡泡龙 2 街机版（欧版）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Bust-A-Move 2 - Arcade Edition (Europe)",
       "system": "PS1",
       "tags": [
@@ -4726,6 +5368,8 @@
     },
     {
       "name": "泡泡龙 2 街机版（意版）（再版）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Bust-A-Move 2 - Arcade Edition (Italy) (Reprint)",
       "system": "PS1",
       "tags": [
@@ -4740,6 +5384,8 @@
     },
     {
       "name": "泡泡龙 3（欧版）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Bust-A-Move 3 DX (Europe)",
       "system": "PS1",
       "tags": [
@@ -4754,6 +5400,8 @@
     },
     {
       "name": "泡泡龙 3（意版）（再版）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Bust-A-Move 3 DX (Italy) (Reprint)",
       "system": "PS1",
       "tags": [
@@ -4768,6 +5416,8 @@
     },
     {
       "name": "泡泡龙 4（欧版）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Bust-A-Move 4 (Europe)",
       "system": "PS1",
       "tags": [
@@ -4782,6 +5432,8 @@
     },
     {
       "name": "Buttsubushi：对战动作（德版）",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "name_en": "Buttsubushi (Germany)",
       "system": "PS1",
       "tags": [
@@ -4795,6 +5447,8 @@
     },
     {
       "name": "C-12 - 最后的抵抗（欧版）（En/Fr/De/Es/It）（试玩版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "C-12 - Final Resistance (Europe) (En,Fr,De,Es,It) (Demo)",
       "system": "PS1",
       "tags": [
@@ -4810,6 +5464,8 @@
     },
     {
       "name": "C-12 - 最后的抵抗（欧版）（Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "C-12 - Final Resistance (Europe) (Es,It)",
       "system": "PS1",
       "tags": [
@@ -4824,6 +5480,8 @@
     },
     {
       "name": "C-12 - 最后的抵抗（欧版）（Fr/De）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "C-12 - Final Resistance (Europe) (Fr,De)",
       "system": "PS1",
       "tags": [
@@ -4838,6 +5496,8 @@
     },
     {
       "name": "C-12 - 最后的抵抗（欧版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "C-12 - Final Resistance (Europe)",
       "system": "PS1",
       "tags": [
@@ -4852,6 +5512,8 @@
     },
     {
       "name": "C3 赛车：汽车制造商锦标赛（欧版）（En/Fr/De/Es/It）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "C3 Racing - Car Constructors Championship (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -4866,6 +5528,7 @@
     },
     {
       "name": "DBZ死球区（德版）",
+      "genre": "体育",
       "name_en": "CBZ - CyBall Zone (Germany)",
       "system": "PS1",
       "tags": [
@@ -4880,6 +5543,8 @@
     },
     {
       "name": "CT特种部队（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "name_en": "CT Special Forces (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -4894,6 +5559,8 @@
     },
     {
       "name": "CT特种部队 2 - 重回地狱（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "name_en": "CT Special Forces - Back to Hell (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -4908,6 +5575,8 @@
     },
     {
       "name": "CT特种部队 3 - 生化袭击（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "name_en": "CT Special Forces 3 - Bioterror (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -4922,6 +5591,7 @@
     },
     {
       "name": "凯撒的宫殿（欧版）",
+      "genre": "棋牌",
       "name_en": "Caesars Palace (Europe)",
       "system": "PS1",
       "tags": [
@@ -4936,6 +5606,7 @@
     },
     {
       "name": "凯撒的宫殿 - 千年的黄金（欧版）",
+      "genre": "棋牌",
       "name_en": "Caesars Palace 2000 - Millennium Gold Edition (Europe)",
       "system": "PS1",
       "tags": [
@@ -4950,6 +5621,7 @@
     },
     {
       "name": "凯撒的宫殿 2（欧版）",
+      "genre": "棋牌",
       "name_en": "Caesars Palace II (Europe)",
       "system": "PS1",
       "tags": [
@@ -4964,6 +5636,8 @@
     },
     {
       "name": "加州冲浪（欧版）",
+      "genre": "体育",
+      "subgenre": "水上运动",
       "name_en": "California Surfing (Europe)",
       "system": "PS1",
       "tags": [
@@ -4978,6 +5652,8 @@
     },
     {
       "name": "加州水上运动（欧版）（En/Fr/De）",
+      "genre": "体育",
+      "subgenre": "水上运动",
       "name_en": "California Watersports (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -4992,6 +5668,8 @@
     },
     {
       "name": "卡普空时代（欧版）（第 1 张盘）（Wings of Destiny）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Capcom Generations (Europe) (Disc 1) (Wings of Destiny)",
       "system": "PS1",
       "tags": [
@@ -5007,6 +5685,8 @@
     },
     {
       "name": "卡普空时代（欧版）（第 2 张盘）（Chronicles of Arthur）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Capcom Generations (Europe) (Disc 2) (Chronicles of Arthur)",
       "system": "PS1",
       "tags": [
@@ -5022,6 +5702,8 @@
     },
     {
       "name": "卡普空时代（欧版）（第 3 张盘）（The First Generation）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Capcom Generations (Europe) (Disc 3) (The First Generation)",
       "system": "PS1",
       "tags": [
@@ -5037,6 +5719,8 @@
     },
     {
       "name": "卡普空时代（欧版）（第 4 张盘）（Blazing Guns）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Capcom Generations (Europe) (Disc 4) (Blazing Guns)",
       "system": "PS1",
       "tags": [
@@ -5052,6 +5736,8 @@
     },
     {
       "name": "卡普空时代（德版）（第 1 张盘）（Wings of Destiny）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Capcom Generations (Germany) (Disc 1) (Wings of Destiny)",
       "system": "PS1",
       "tags": [
@@ -5067,6 +5753,8 @@
     },
     {
       "name": "卡普空时代（德版）（第 2 张盘）（Chronicles of Arthur）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Capcom Generations (Germany) (Disc 2) (Chronicles of Arthur)",
       "system": "PS1",
       "tags": [
@@ -5082,6 +5770,8 @@
     },
     {
       "name": "卡普空时代（德版）（第 3 张盘）（The First Generation）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Capcom Generations (Germany) (Disc 3) (The First Generation)",
       "system": "PS1",
       "tags": [
@@ -5097,6 +5787,8 @@
     },
     {
       "name": "卡普空对SNK - 千禧之战（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Capcom vs. SNK - Millennium Fight 2000 Pro (Europe)",
       "system": "PS1",
       "tags": [
@@ -5111,6 +5803,8 @@
     },
     {
       "name": "家庭卡牌游戏（欧版）",
+      "genre": "棋牌",
+      "subgenre": "卡牌",
       "name_en": "Card Shark (Europe)",
       "system": "PS1",
       "tags": [
@@ -5125,6 +5819,8 @@
     },
     {
       "name": "血腥格斗（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Cardinal Syn (Europe)",
       "system": "PS1",
       "tags": [
@@ -5139,6 +5835,8 @@
     },
     {
       "name": "血腥格斗（法版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Cardinal Syn (France)",
       "system": "PS1",
       "tags": [
@@ -5153,6 +5851,8 @@
     },
     {
       "name": "恶煞车手（欧版）（En/Fr/Es/It）",
+      "genre": "竞速",
+      "subgenre": "战斗竞速",
       "name_en": "Carmageddon (Europe) (En,Fr,Es,It)",
       "system": "PS1",
       "tags": [
@@ -5167,6 +5867,8 @@
     },
     {
       "name": "恶煞车手（德版）（En/Fr/De/Es）",
+      "genre": "竞速",
+      "subgenre": "战斗竞速",
       "name_en": "Carmageddon (Germany) (En,Fr,De,Es)",
       "system": "PS1",
       "tags": [
@@ -5181,6 +5883,8 @@
     },
     {
       "name": "杀戮之心（欧版）（En/Fr/De/Es/It）",
+      "genre": "策略",
+      "subgenre": "回合策略",
       "name_en": "Carnage Heart (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -5195,6 +5899,8 @@
     },
     {
       "name": "鬼马小精灵（欧版）（En/Fr/De）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Casper (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -5209,6 +5915,8 @@
     },
     {
       "name": "鬼马小精灵 - 世界各地的朋友（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Casper - Friends Around the World (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -5223,6 +5931,8 @@
     },
     {
       "name": "恶魔城 - 月下夜想曲（欧版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Castlevania - Symphony of the Night (Europe)",
       "system": "PS1",
       "tags": [
@@ -5237,6 +5947,8 @@
     },
     {
       "name": "恶魔城 年代记（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Castlevania Chronicles (Europe)",
       "system": "PS1",
       "tags": [
@@ -5251,6 +5963,8 @@
     },
     {
       "name": "嘉实多本田摩托车竞赛（欧版）（En/Fr/De/It）",
+      "genre": "竞速",
+      "subgenre": "摩托竞速",
       "name_en": "Castrol Honda Superbike Racing (Europe) (En,Fr,De,It)",
       "system": "PS1",
       "tags": [
@@ -5265,6 +5979,8 @@
     },
     {
       "name": "嘉实多本田摩托车队 VTR（欧版）（En/Fr/De/It）",
+      "genre": "竞速",
+      "subgenre": "摩托竞速",
       "name_en": "Castrol Honda VTR (Europe) (En,Fr,De,It)",
       "system": "PS1",
       "tags": [
@@ -5279,6 +5995,8 @@
     },
     {
       "name": "卡坦岛 - 起源之岛（德版）",
+      "genre": "棋牌",
+      "subgenre": "桌游",
       "name_en": "Catan - Die erste Insel (Germany)",
       "system": "PS1",
       "tags": [
@@ -5293,6 +6011,8 @@
     },
     {
       "name": "蜈蚣（欧版）（En/Es/Sv）",
+      "genre": "射击",
+      "subgenre": "多向射击",
       "name_en": "Centipede (Europe) (En,Es,Sv)",
       "system": "PS1",
       "tags": [
@@ -5307,6 +6027,8 @@
     },
     {
       "name": "蜈蚣（欧版）（Fr/De/It/Nl）",
+      "genre": "射击",
+      "subgenre": "多向射击",
       "name_en": "Centipede (Europe) (Fr,De,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -5321,6 +6043,8 @@
     },
     {
       "name": "钓鱼大赛（欧版）",
+      "genre": "体育",
+      "subgenre": "钓鱼",
       "name_en": "Championship Bass (Europe)",
       "system": "PS1",
       "tags": [
@@ -5335,6 +6059,8 @@
     },
     {
       "name": "冠军足球经理竞猜（欧版）",
+      "genre": "休闲",
+      "subgenre": "问答",
       "name_en": "Championship Manager Quiz (Europe)",
       "system": "PS1",
       "tags": [
@@ -5349,6 +6075,8 @@
     },
     {
       "name": "越野机车冠军赛 2001（欧版）",
+      "genre": "竞速",
+      "subgenre": "摩托竞速",
       "name_en": "Championship Motocross 2001 featuring Ricky Carmichael (Europe)",
       "system": "PS1",
       "tags": [
@@ -5363,6 +6091,8 @@
     },
     {
       "name": "越野机车冠军赛（欧版）",
+      "genre": "竞速",
+      "subgenre": "摩托竞速",
       "name_en": "Championship Motocross featuring Ricky Carmichael (Europe)",
       "system": "PS1",
       "tags": [
@@ -5377,6 +6107,8 @@
     },
     {
       "name": "冲浪冠军（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "体育",
+      "subgenre": "水上运动",
       "name_en": "Championship Surfer (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -5391,6 +6123,8 @@
     },
     {
       "name": "混沌爆发（欧版）（En/Fr/De/It）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Chaos Break (Europe) (En,Fr,De,It)",
       "system": "PS1",
       "tags": [
@@ -5405,6 +6139,8 @@
     },
     {
       "name": "午夜列车（欧版）（第 1 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -5420,6 +6156,8 @@
     },
     {
       "name": "午夜列车（欧版）（第 2 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -5435,6 +6173,8 @@
     },
     {
       "name": "午夜列车（法版）（第 1 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -5450,6 +6190,8 @@
     },
     {
       "name": "午夜列车（法版）（第 2 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -5465,6 +6207,8 @@
     },
     {
       "name": "午夜列车（德版）（第 1 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -5480,6 +6224,8 @@
     },
     {
       "name": "午夜列车（德版）（第 2 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -5495,6 +6241,8 @@
     },
     {
       "name": "午夜列车（意版）（第 1 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -5510,6 +6258,8 @@
     },
     {
       "name": "午夜列车（意版）（第 2 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -5525,6 +6275,8 @@
     },
     {
       "name": "午夜列车（西班牙版）（第 1 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express - El Expreso de la Muerte (Spain) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -5540,6 +6292,8 @@
     },
     {
       "name": "午夜列车（西班牙版）（第 2 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chase the Express - El Expreso de la Muerte (Spain) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -5555,6 +6309,8 @@
     },
     {
       "name": "国际象棋（欧版）",
+      "genre": "棋牌",
+      "subgenre": "棋类",
       "name_en": "Checkmate (Europe)",
       "system": "PS1",
       "tags": [
@@ -5569,6 +6325,8 @@
     },
     {
       "name": "国际象棋 2（欧版）",
+      "genre": "棋牌",
+      "subgenre": "棋类",
       "name_en": "Checkmate II (Europe)",
       "system": "PS1",
       "tags": [
@@ -5583,6 +6341,8 @@
     },
     {
       "name": "小鼠大逃亡（欧版）（En/Fr）",
+      "genre": "益智",
+      "subgenre": "逻辑解谜",
       "name_en": "Cheesy (Europe) (En,Fr)",
       "system": "PS1",
       "tags": [
@@ -5597,6 +6357,8 @@
     },
     {
       "name": "国际象棋大师 3D（欧版）",
+      "genre": "棋牌",
+      "subgenre": "棋类",
       "name_en": "Chessmaster 3-D, The (Europe)",
       "system": "PS1",
       "tags": [
@@ -5611,6 +6373,8 @@
     },
     {
       "name": "国际象棋大师 2（欧版）",
+      "genre": "棋牌",
+      "subgenre": "棋类",
       "name_en": "Chessmaster II (Europe)",
       "system": "PS1",
       "tags": [
@@ -5625,6 +6389,8 @@
     },
     {
       "name": "断剑 - 圣堂武士之谜（法版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Chevaliers de Baphomet, Les (France)",
       "system": "PS1",
       "tags": [
@@ -5639,6 +6405,8 @@
     },
     {
       "name": "问答大富豪（意版）",
+      "genre": "休闲",
+      "subgenre": "问答",
       "name_en": "Chi Vuol Essere Miliardario (Italy)",
       "system": "PS1",
       "tags": [
@@ -5653,6 +6421,8 @@
     },
     {
       "name": "百万富翁 2（意版）",
+      "genre": "休闲",
+      "subgenre": "问答",
       "name_en": "Chi Vuol Essere Milionario - Seconda Edizione (Italy)",
       "system": "PS1",
       "tags": [
@@ -5667,6 +6437,8 @@
     },
     {
       "name": "小鸡快跑（欧版）（Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chicken Run (Europe) (Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -5681,6 +6453,8 @@
     },
     {
       "name": "小鸡快跑（欧版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Chicken Run (Europe)",
       "system": "PS1",
       "tags": [
@@ -5695,6 +6469,8 @@
     },
     {
       "name": "酷爽滑雪（欧版）（En/Fr/De/Es/It）",
+      "genre": "体育",
+      "subgenre": "滑雪",
       "name_en": "Chill (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -5709,6 +6485,8 @@
     },
     {
       "name": "紫禁城之谜（欧版）（En/Es/Nl/Sv）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "China - The Forbidden City (Europe) (En,Es,Nl,Sv)",
       "system": "PS1",
       "tags": [
@@ -5723,6 +6501,8 @@
     },
     {
       "name": "紫禁城之谜（法版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Chine - Intrigue dans la Cite Interdite (France)",
       "system": "PS1",
       "tags": [
@@ -5737,6 +6517,8 @@
     },
     {
       "name": "陆行鸟赛车（欧版）",
+      "genre": "竞速",
+      "subgenre": "卡丁车",
       "name_en": "Chocobo Racing (Europe)",
       "system": "PS1",
       "tags": [
@@ -5751,6 +6533,8 @@
     },
     {
       "name": "‌克里斯·卡马拉‌的街头足球（欧版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Chris Kamara's Street Soccer (Europe)",
       "system": "PS1",
       "tags": [
@@ -5765,6 +6549,8 @@
     },
     {
       "name": "剑的编年史（欧版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Chronicles of the Sword (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -5780,6 +6566,8 @@
     },
     {
       "name": "剑的编年史（欧版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Chronicles of the Sword (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -5795,6 +6583,8 @@
     },
     {
       "name": "剑的编年史（德版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Chronicles of the Sword (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -5810,6 +6600,8 @@
     },
     {
       "name": "剑的编年史（德版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Chronicles of the Sword (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -5825,6 +6617,8 @@
     },
     {
       "name": "紫禁城之谜（意版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Cina - Crimini nella Citta Proibita (Italy)",
       "system": "PS1",
       "tags": [
@@ -5839,6 +6633,8 @@
     },
     {
       "name": "辛迪的加勒比假日（欧版）",
+      "genre": "休闲",
+      "subgenre": "互动娱乐",
       "name_en": "Cindy's Caribbean Holiday (Europe)",
       "system": "PS1",
       "tags": [
@@ -5853,6 +6649,8 @@
     },
     {
       "name": "辛迪的时尚世界（欧版）",
+      "genre": "休闲",
+      "subgenre": "互动娱乐",
       "name_en": "Cindy's Fashion World (Europe)",
       "system": "PS1",
       "tags": [
@@ -5867,6 +6665,8 @@
     },
     {
       "name": "新形式赛车（欧版）（En/Fr/De/Es/It）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Circuit Breakers (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -5881,6 +6681,8 @@
     },
     {
       "name": "童梦失魂夜（法版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Cite des Enfants Perdus, La (France)",
       "system": "PS1",
       "tags": [
@@ -5895,6 +6697,8 @@
     },
     {
       "name": "童梦失魂夜（欧版）（En/Es/It）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "City of Lost Children, The (Europe) (En,Es,It)",
       "system": "PS1",
       "tags": [
@@ -5909,6 +6713,8 @@
     },
     {
       "name": "童梦失魂夜（西班牙版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Ciudad de los ninos perdidos, La (Spain)",
       "system": "PS1",
       "tags": [
@@ -5923,6 +6729,8 @@
     },
     {
       "name": "文明（欧版）",
+      "genre": "策略",
+      "subgenre": "回合策略",
       "name_en": "Civilization II (Europe)",
       "system": "PS1",
       "tags": [
@@ -5937,6 +6745,8 @@
     },
     {
       "name": "文明（法版）",
+      "genre": "策略",
+      "subgenre": "回合策略",
       "name_en": "Civilization II (France)",
       "system": "PS1",
       "tags": [
@@ -5951,6 +6761,8 @@
     },
     {
       "name": "文明（德版）",
+      "genre": "策略",
+      "subgenre": "回合策略",
       "name_en": "Civilization II (Germany)",
       "system": "PS1",
       "tags": [
@@ -5965,6 +6777,8 @@
     },
     {
       "name": "文明（意版）",
+      "genre": "策略",
+      "subgenre": "回合策略",
       "name_en": "Civilization II (Italy)",
       "system": "PS1",
       "tags": [
@@ -5979,6 +6793,8 @@
     },
     {
       "name": "文明（西班牙版）",
+      "genre": "策略",
+      "subgenre": "回合策略",
       "name_en": "Civilization II (Spain)",
       "system": "PS1",
       "tags": [
@@ -5993,6 +6809,8 @@
     },
     {
       "name": "埃及艳后宝石方块（欧版）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Cleopatra Fortune (Europe)",
       "system": "PS1",
       "tags": [
@@ -6007,6 +6825,8 @@
     },
     {
       "name": "钟楼（欧版）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Clock Tower (Europe)",
       "system": "PS1",
       "tags": [
@@ -6021,6 +6841,8 @@
     },
     {
       "name": "钟楼（德版）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Clock Tower (Germany)",
       "system": "PS1",
       "tags": [
@@ -6035,6 +6857,8 @@
     },
     {
       "name": "Club Solaris：年度小姐（俄版）（En/Ru）（非官方）",
+      "genre": "休闲",
+      "subgenre": "互动娱乐",
       "name_en": "Club Solaris - Miss goda (Russia) (En,Ru) (Unl)",
       "system": "PS1",
       "tags": [
@@ -6049,6 +6873,8 @@
     },
     {
       "name": "战地猪影（法版）",
+      "genre": "策略",
+      "subgenre": "战棋",
       "name_en": "Cochons de Guerre, Les (France)",
       "system": "PS1",
       "tags": [
@@ -6063,6 +6889,8 @@
     },
     {
       "name": "冷血杀手（德版）（第 1 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Cold Blood (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -6078,6 +6906,8 @@
     },
     {
       "name": "冷血杀手（德版）（第 2 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Cold Blood (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -6093,6 +6923,8 @@
     },
     {
       "name": "柯林·麦克雷拉力赛（欧版）（En/Fr/De/Es）（v1.0）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Colin McRae Rally (Europe) (En,Fr,De,Es) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -6107,6 +6939,8 @@
     },
     {
       "name": "柯林·麦克雷拉力赛（欧版）（En/Fr/De/Es）（v1.1）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Colin McRae Rally (Europe) (En,Fr,De,Es) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -6121,6 +6955,8 @@
     },
     {
       "name": "柯林·麦克雷拉力赛（欧版）（En/Fr/De/Es）（v1.2）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Colin McRae Rally (Europe) (En,Fr,De,Es) (v1.2)",
       "system": "PS1",
       "tags": [
@@ -6135,6 +6971,8 @@
     },
     {
       "name": "柯林·麦克雷拉力赛（欧版）（En/Fr/De/Es）（v1.3）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Colin McRae Rally (Europe) (En,Fr,De,Es) (v1.3)",
       "system": "PS1",
       "tags": [
@@ -6149,6 +6987,8 @@
     },
     {
       "name": "柯林·麦克雷拉力赛（德版）（试玩版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Colin McRae Rally (Germany) (Demo)",
       "system": "PS1",
       "tags": [
@@ -6164,6 +7004,8 @@
     },
     {
       "name": "柯林·麦克雷拉力赛（意版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Colin McRae Rally (Italy)",
       "system": "PS1",
       "tags": [
@@ -6178,6 +7020,8 @@
     },
     {
       "name": "科林·麦克雷拉力赛 2（欧版）（En/Fr/De/Es/It）（v1.0）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Colin McRae Rally 2.0 (Europe) (En,Fr,De,Es,It) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -6192,6 +7036,8 @@
     },
     {
       "name": "科林·麦克雷拉力赛 2（欧版）（En/Fr/De/Es/It）（v1.1）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Colin McRae Rally 2.0 (Europe) (En,Fr,De,Es,It) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -6206,6 +7052,8 @@
     },
     {
       "name": "殖民地战争（欧版）（第 1 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -6221,6 +7069,8 @@
     },
     {
       "name": "殖民地战争（欧版）（第 2 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -6236,6 +7086,8 @@
     },
     {
       "name": "殖民地战争（欧版）（Fr/De）（试玩版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (Europe) (Fr,De) (Demo)",
       "system": "PS1",
       "tags": [
@@ -6251,6 +7103,8 @@
     },
     {
       "name": "殖民地战争（法版）（第 1 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -6266,6 +7120,8 @@
     },
     {
       "name": "殖民地战争（法版）（第 2 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -6281,6 +7137,8 @@
     },
     {
       "name": "殖民地战争（德版）（第 1 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -6296,6 +7154,8 @@
     },
     {
       "name": "殖民地战争（德版）（第 2 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -6311,6 +7171,8 @@
     },
     {
       "name": "殖民地战争（意版）（第 1 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -6326,6 +7188,8 @@
     },
     {
       "name": "殖民地战争（意版）（第 2 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -6341,6 +7205,8 @@
     },
     {
       "name": "殖民地战争（西班牙版）（第 1 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (Spain) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -6356,6 +7222,8 @@
     },
     {
       "name": "殖民地战争（西班牙版）（第 2 张盘）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars (Spain) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -6371,6 +7239,8 @@
     },
     {
       "name": "殖民地战争 - 红色太阳（西班牙版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - El Sol Rojo (Spain)",
       "system": "PS1",
       "tags": [
@@ -6385,6 +7255,8 @@
     },
     {
       "name": "殖民地战争 - 红色太阳（欧版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - Red Sun (Europe)",
       "system": "PS1",
       "tags": [
@@ -6399,6 +7271,8 @@
     },
     {
       "name": "殖民地战争 - 红色太阳（法版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - Red Sun (France)",
       "system": "PS1",
       "tags": [
@@ -6413,6 +7287,8 @@
     },
     {
       "name": "殖民地战争 - 红色太阳（德版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - Red Sun (Germany)",
       "system": "PS1",
       "tags": [
@@ -6427,6 +7303,8 @@
     },
     {
       "name": "殖民地战争 - 复仇（欧版）（试玩版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - Vengeance (Europe) (Demo)",
       "system": "PS1",
       "tags": [
@@ -6442,6 +7320,8 @@
     },
     {
       "name": "殖民地战争 - 复仇（欧版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - Vengeance (Europe)",
       "system": "PS1",
       "tags": [
@@ -6456,6 +7336,8 @@
     },
     {
       "name": "殖民地战争 - 复仇（法版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - Vengeance (France)",
       "system": "PS1",
       "tags": [
@@ -6470,6 +7352,8 @@
     },
     {
       "name": "殖民地战争 - 复仇（德版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - Vengeance (Germany)",
       "system": "PS1",
       "tags": [
@@ -6484,6 +7368,8 @@
     },
     {
       "name": "殖民地战争 - 复仇（意版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - Vengeance (Italy)",
       "system": "PS1",
       "tags": [
@@ -6498,6 +7384,8 @@
     },
     {
       "name": "殖民地战争 - 复仇（西班牙版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Colony Wars - Vengeance (Spain)",
       "system": "PS1",
       "tags": [
@@ -6512,6 +7400,8 @@
     },
     {
       "name": "命令与征服（欧版）（第 1 张盘）（GDI）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer (Europe) (Disc 1) (GDI)",
       "system": "PS1",
       "tags": [
@@ -6527,6 +7417,8 @@
     },
     {
       "name": "命令与征服（欧版）（第 2 张盘）（NOD）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer (Europe) (Disc 2) (NOD)",
       "system": "PS1",
       "tags": [
@@ -6542,6 +7434,8 @@
     },
     {
       "name": "命令与征服（法版）（第 1 张盘）（GDI）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer (France) (Disc 1) (GDI)",
       "system": "PS1",
       "tags": [
@@ -6557,6 +7451,8 @@
     },
     {
       "name": "命令与征服（法版）（第 2 张盘）（NOD）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer (France) (Disc 2) (NOD)",
       "system": "PS1",
       "tags": [
@@ -6572,6 +7468,8 @@
     },
     {
       "name": "命令与征服：红色警戒／兽化格斗（德版）（试玩版）",
+      "genre": "合集",
+      "subgenre": "游戏合集",
       "name_en": "Command & Conquer - Alarmstufe Rot & Bloody Roar (Germany) (Demo)",
       "system": "PS1",
       "tags": [
@@ -6587,6 +7485,8 @@
     },
     {
       "name": "命令与征服 - 红色警报（德版）（第 1 张盘）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Alarmstufe Rot (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -6602,6 +7502,8 @@
     },
     {
       "name": "命令与征服 - 红色警报（德版）（第 2 张盘）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Alarmstufe Rot (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -6617,6 +7519,8 @@
     },
     {
       "name": "命令与征服 - 红色警戒 - 复仇（德版）（第 1 张盘）（Die Alliierten）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Alarmstufe Rot - Gegenschlag (Germany) (Disc 1) (Die Alliierten)",
       "system": "PS1",
       "tags": [
@@ -6632,6 +7536,8 @@
     },
     {
       "name": "命令与征服 - 红色警戒 - 复仇（德版）（第 2 张盘）（Die Sowjets）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Alarmstufe Rot - Gegenschlag (Germany) (Disc 2) (Die Sowjets)",
       "system": "PS1",
       "tags": [
@@ -6647,6 +7553,8 @@
     },
     {
       "name": "命令与征服 - 红色警报（法版）（试玩版）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Alerte Rouge (France) (Demo)",
       "system": "PS1",
       "tags": [
@@ -6662,6 +7570,8 @@
     },
     {
       "name": "命令与征服 - 红色警报（法版）（第 1 张盘）（Allies）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Alerte Rouge (France) (Disc 1) (Allies)",
       "system": "PS1",
       "tags": [
@@ -6677,6 +7587,8 @@
     },
     {
       "name": "命令与征服 - 红色警报（法版）（第 2 张盘）（Sovietiques）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Alerte Rouge (France) (Disc 2) (Sovietiques)",
       "system": "PS1",
       "tags": [
@@ -6692,6 +7604,8 @@
     },
     {
       "name": "命令与征服 - 红色警戒 - 复仇（法版）（第 1 张盘）（Allies）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Alerte Rouge - Mission Tesla (France) (Disc 1) (Allies)",
       "system": "PS1",
       "tags": [
@@ -6707,6 +7621,8 @@
     },
     {
       "name": "命令与征服 - 红色警戒 - 复仇（法版）（第 2 张盘）（Sovietiques）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Alerte Rouge - Mission Tesla (France) (Disc 2) (Sovietiques)",
       "system": "PS1",
       "tags": [
@@ -6722,6 +7638,8 @@
     },
     {
       "name": "命令与征服 - 红色警报（欧版）（第 1 张盘）（Allies）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Red Alert (Europe) (Disc 1) (Allies)",
       "system": "PS1",
       "tags": [
@@ -6737,6 +7655,8 @@
     },
     {
       "name": "命令与征服 - 红色警报（欧版）（第 2 张盘）（Soviet）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Red Alert (Europe) (Disc 2) (Soviet)",
       "system": "PS1",
       "tags": [
@@ -6752,6 +7672,8 @@
     },
     {
       "name": "命令与征服 - 红色警戒 - 复仇（欧版）（第 1 张盘）（Allies）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Red Alert - Retaliation (Europe) (Disc 1) (Allies)",
       "system": "PS1",
       "tags": [
@@ -6767,6 +7689,8 @@
     },
     {
       "name": "命令与征服 - 红色警戒 - 复仇（欧版）（第 2 张盘）（Soviet）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Red Alert - Retaliation (Europe) (Disc 2) (Soviet)",
       "system": "PS1",
       "tags": [
@@ -6782,6 +7706,8 @@
     },
     {
       "name": "命令与征服（德版）（试玩版）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Teil 1 - Der Tiberiumkonflikt (Germany) (Demo)",
       "system": "PS1",
       "tags": [
@@ -6797,6 +7723,8 @@
     },
     {
       "name": "命令与征服（德版）（第 1 张盘）（GDI）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Teil 1 - Der Tiberiumkonflikt (Germany) (Disc 1) (GDI)",
       "system": "PS1",
       "tags": [
@@ -6812,6 +7740,8 @@
     },
     {
       "name": "命令与征服（德版）（第 2 张盘）（NOD）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Command & Conquer - Teil 1 - Der Tiberiumkonflikt (Germany) (Disc 2) (NOD)",
       "system": "PS1",
       "tags": [
@@ -6827,6 +7757,8 @@
     },
     {
       "name": "建造大亨（欧版）（En/Fr/De/Es）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "Constructor (Europe) (En,Fr,De,Es)",
       "system": "PS1",
       "tags": [
@@ -6841,6 +7773,8 @@
     },
     {
       "name": "魂斗罗 - 战争的遗产（欧版）",
+      "genre": "射击",
+      "subgenre": "跑枪射击",
       "name_en": "Contra - Legacy of War (Europe)",
       "system": "PS1",
       "tags": [
@@ -6855,6 +7789,8 @@
     },
     {
       "name": "劲爆滑雪（欧版）",
+      "genre": "体育",
+      "subgenre": "滑雪",
       "name_en": "Cool Boarders (Europe)",
       "system": "PS1",
       "tags": [
@@ -6869,6 +7805,8 @@
     },
     {
       "name": "劲爆滑雪 2（欧版）",
+      "genre": "体育",
+      "subgenre": "滑雪",
       "name_en": "Cool Boarders 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -6883,6 +7821,8 @@
     },
     {
       "name": "滑雪风云 3（欧版）",
+      "genre": "体育",
+      "subgenre": "滑雪",
       "name_en": "Cool Boarders 3 (Europe)",
       "system": "PS1",
       "tags": [
@@ -6897,6 +7837,8 @@
     },
     {
       "name": "滑雪风云 4（欧版）",
+      "genre": "体育",
+      "subgenre": "滑雪",
       "name_en": "Cool Boarders 4 (Europe)",
       "system": "PS1",
       "tags": [
@@ -6911,6 +7853,8 @@
     },
     {
       "name": "98世界杯（法版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Coupe du Monde 98 (France)",
       "system": "PS1",
       "tags": [
@@ -6925,6 +7869,8 @@
     },
     {
       "name": "FIFA 2002韩日世界杯（法版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "Coupe du Monde FIFA 2002 (France)",
       "system": "PS1",
       "tags": [
@@ -6939,6 +7885,8 @@
     },
     {
       "name": "疯狂脚踏车（欧版）（En/Fr/De/It）",
+      "genre": "体育",
+      "subgenre": "极限运动",
       "name_en": "Courier Crisis - The Saga of the Modern Fatalist (Europe) (En,Fr,De,It)",
       "system": "PS1",
       "tags": [
@@ -6953,6 +7901,8 @@
     },
     {
       "name": "古惑狼（欧版）（EDC）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Crash Bandicoot (Europe) (EDC)",
       "system": "PS1",
       "tags": [
@@ -6967,6 +7917,8 @@
     },
     {
       "name": "古惑狼（欧版）（无 EDC）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Crash Bandicoot (Europe) (No EDC)",
       "system": "PS1",
       "tags": [
@@ -6981,6 +7933,8 @@
     },
     {
       "name": "古惑狼 2（欧版）（En/Fr/De/Es/It）（EDC）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Crash Bandicoot 2 - Cortex Strikes Back (Europe) (En,Fr,De,Es,It) (EDC)",
       "system": "PS1",
       "tags": [
@@ -6995,6 +7949,8 @@
     },
     {
       "name": "古惑狼 2（欧版）（En/Fr/De/Es/It）（无 EDC）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Crash Bandicoot 2 - Cortex Strikes Back (Europe) (En,Fr,De,Es,It) (No EDC)",
       "system": "PS1",
       "tags": [
@@ -7009,6 +7965,8 @@
     },
     {
       "name": "精灵部落（欧版）（En/Fr/De/Es/It）",
+      "genre": "模拟",
+      "subgenre": "养成模拟",
       "name_en": "Creatures (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -7023,6 +7981,8 @@
     },
     {
       "name": "精灵部落 - 空中之旅（欧版）（En/Fr/De/Es/It）",
+      "genre": "模拟",
+      "subgenre": "养成模拟",
       "name_en": "Creatures - Raised in Space (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -7037,6 +7997,8 @@
     },
     {
       "name": "板球 2000（欧版）",
+      "genre": "体育",
+      "subgenre": "板球",
       "name_en": "Cricket 2000 (Europe)",
       "system": "PS1",
       "tags": [
@@ -7051,6 +8013,8 @@
     },
     {
       "name": "犯罪杀手（欧版）（试玩版）",
+      "genre": "射击",
+      "subgenre": "载具射击",
       "name_en": "Crime Killer (Europe) (Demo)",
       "system": "PS1",
       "tags": [
@@ -7066,6 +8030,8 @@
     },
     {
       "name": "犯罪杀手（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "载具射击",
       "name_en": "Crime Killer (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -7080,6 +8046,8 @@
     },
     {
       "name": "惊爆点（欧版）",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "name_en": "Crisis Beat (Europe)",
       "system": "PS1",
       "tags": [
@@ -7094,6 +8062,8 @@
     },
     {
       "name": "临界深度（欧版）",
+      "genre": "射击",
+      "subgenre": "载具射击",
       "name_en": "Critical Depth (Europe)",
       "system": "PS1",
       "tags": [
@@ -7108,6 +8078,8 @@
     },
     {
       "name": "御意见无用（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Criticom (Europe)",
       "system": "PS1",
       "tags": [
@@ -7122,6 +8094,8 @@
     },
     {
       "name": "超级克拉鳄（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Croc - Legend of the Gobbos (Europe)",
       "system": "PS1",
       "tags": [
@@ -7136,6 +8110,8 @@
     },
     {
       "name": "小鳄鱼闯天关（欧版）（En/Fr/De/Es/It/Nl/Sv）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Croc 2 (Europe) (En,Fr,De,Es,It,Nl,Sv)",
       "system": "PS1",
       "tags": [
@@ -7150,6 +8126,8 @@
     },
     {
       "name": "乌鸦 2 - 天使之城（欧版）",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "name_en": "Crow, The - City of Angels (Europe)",
       "system": "PS1",
       "tags": [
@@ -7164,6 +8142,8 @@
     },
     {
       "name": "乌鸦 2 - 天使之城（德版）",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "name_en": "Crow, The - City of Angels (Germany)",
       "system": "PS1",
       "tags": [
@@ -7178,6 +8158,7 @@
     },
     {
       "name": "十字军（欧版）",
+      "genre": "射击",
       "name_en": "Crusader - No Remorse (Europe)",
       "system": "PS1",
       "tags": [
@@ -7192,6 +8173,7 @@
     },
     {
       "name": "十字军（法版）",
+      "genre": "射击",
       "name_en": "Crusader - No Remorse (France)",
       "system": "PS1",
       "tags": [
@@ -7206,6 +8188,7 @@
     },
     {
       "name": "十字军（德版）",
+      "genre": "射击",
       "name_en": "Crusader - No Remorse (Germany)",
       "system": "PS1",
       "tags": [
@@ -7220,6 +8203,8 @@
     },
     {
       "name": "魔法门 - 十字军传奇（欧版）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Crusaders of Might and Magic (Europe)",
       "system": "PS1",
       "tags": [
@@ -7234,6 +8219,8 @@
     },
     {
       "name": "魔法门 - 十字军传奇（法版）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Crusaders of Might and Magic (France)",
       "system": "PS1",
       "tags": [
@@ -7248,6 +8235,8 @@
     },
     {
       "name": "魔法门 - 十字军传奇（德版）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Crusaders of Might and Magic (Germany)",
       "system": "PS1",
       "tags": [
@@ -7262,6 +8251,8 @@
     },
     {
       "name": "魔法门 - 十字军传奇（意版）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Crusaders of Might and Magic (Italy)",
       "system": "PS1",
       "tags": [
@@ -7276,6 +8267,8 @@
     },
     {
       "name": "妖霸天下（欧版）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Crypt Killer (Europe)",
       "system": "PS1",
       "tags": [
@@ -7290,6 +8283,8 @@
     },
     {
       "name": "大家的机器人（欧版）",
+      "genre": "动作",
+      "subgenre": "机甲动作",
       "name_en": "Cubix Robots for Everyone - Race 'n Robots (Europe)",
       "system": "PS1",
       "tags": [
@@ -7304,6 +8299,8 @@
     },
     {
       "name": "暴走战船（欧版）",
+      "genre": "射击",
+      "subgenre": "载具射击",
       "name_en": "CyberSled (Europe)",
       "system": "PS1",
       "tags": [
@@ -7318,6 +8315,8 @@
     },
     {
       "name": "网络速度（欧版）（En/Fr/De）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "CyberSpeed (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -7332,6 +8331,8 @@
     },
     {
       "name": "老虎伍兹的高尔夫球（澳版）",
+      "genre": "体育",
+      "subgenre": "高尔夫",
       "name_en": "CyberTiger (Australia)",
       "system": "PS1",
       "tags": [
@@ -7346,6 +8347,8 @@
     },
     {
       "name": "老虎伍兹的高尔夫球（欧版）（En/Fr/De/Es/Sv）",
+      "genre": "体育",
+      "subgenre": "高尔夫",
       "name_en": "CyberTiger (Europe) (En,Fr,De,Es,Sv)",
       "system": "PS1",
       "tags": [
@@ -7360,6 +8363,7 @@
     },
     {
       "name": "生化悍将（欧版）（Fr/De）",
+      "genre": "冒险",
       "name_en": "Cyberia (Europe) (Fr,De)",
       "system": "PS1",
       "tags": [
@@ -7374,6 +8378,7 @@
     },
     {
       "name": "生化悍将（欧版）",
+      "genre": "冒险",
       "name_en": "Cyberia (Europe)",
       "system": "PS1",
       "tags": [
@@ -7388,6 +8393,8 @@
     },
     {
       "name": "D之食卓（欧版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "D (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -7403,6 +8410,8 @@
     },
     {
       "name": "D之食卓（欧版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "D (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -7418,6 +8427,8 @@
     },
     {
       "name": "D之食卓（欧版）（第 3 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "D (Europe) (Disc 3)",
       "system": "PS1",
       "tags": [
@@ -7433,6 +8444,8 @@
     },
     {
       "name": "D之食卓（法版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "D (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -7448,6 +8461,8 @@
     },
     {
       "name": "D之食卓（法版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "D (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -7463,6 +8478,8 @@
     },
     {
       "name": "D之食卓（法版）（第 3 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "D (France) (Disc 3)",
       "system": "PS1",
       "tags": [
@@ -7478,6 +8495,8 @@
     },
     {
       "name": "D之食卓（德版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "D (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -7493,6 +8512,8 @@
     },
     {
       "name": "D之食卓（德版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "D (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -7508,6 +8529,8 @@
     },
     {
       "name": "D之食卓（德版）（第 3 张盘）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "D (Germany) (Disc 3)",
       "system": "PS1",
       "tags": [
@@ -7523,6 +8546,7 @@
     },
     {
       "name": "DBZ死球区（欧版）（En/Fr/De/Es/It）",
+      "genre": "体育",
       "name_en": "DBZ - Dead Ball Zone (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -7537,6 +8561,8 @@
     },
     {
       "name": "DSF足球经理 2001（德版）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "DSF Fussball Manager 2001 (Germany)",
       "system": "PS1",
       "tags": [
@@ -7551,6 +8577,8 @@
     },
     {
       "name": "DSF足球经理 2002（德版）",
+      "genre": "模拟",
+      "subgenre": "模拟经营",
       "name_en": "DSF Fussball Manager 2002 (Germany)",
       "system": "PS1",
       "tags": [
@@ -7565,6 +8593,8 @@
     },
     {
       "name": "101斑点狗绘图 2（欧版）（En/Fr/De）",
+      "genre": "教育",
+      "subgenre": "绘画",
       "name_en": "Dalmatians 2 (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -7579,6 +8609,8 @@
     },
     {
       "name": "101斑点狗绘图 2（欧版）（En/Fr/De/Nl）",
+      "genre": "教育",
+      "subgenre": "绘画",
       "name_en": "Dalmatians, The (Europe) (En,Fr,De,Nl)",
       "system": "PS1",
       "tags": [
@@ -7593,6 +8625,8 @@
     },
     {
       "name": "舞动英国（英版）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Dance - UK (UK)",
       "system": "PS1",
       "tags": [
@@ -7607,6 +8641,8 @@
     },
     {
       "name": "舞动英国：追加曲目（英版）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Dance - UK eXtra TraX (UK)",
       "system": "PS1",
       "tags": [
@@ -7621,6 +8657,8 @@
     },
     {
       "name": "劲舞革命 - 欧洲（欧版）（Fr/De/Es/It/Nl/Pt）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Dance Europe (Europe) (Fr,De,Es,It,Nl,Pt)",
       "system": "PS1",
       "tags": [
@@ -7635,6 +8673,8 @@
     },
     {
       "name": "劲舞革命 - 迪士尼（欧版）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Dancing Stage - Disney Mix (Europe)",
       "system": "PS1",
       "tags": [
@@ -7649,6 +8689,8 @@
     },
     {
       "name": "劲爆热舞 - 欧洲（欧版）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Dancing Stage - Euromix (Europe)",
       "system": "PS1",
       "tags": [
@@ -7663,6 +8705,8 @@
     },
     {
       "name": "劲爆热舞 - 派对版（欧版）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Dancing Stage - Party Edition (Europe)",
       "system": "PS1",
       "tags": [
@@ -7677,6 +8721,8 @@
     },
     {
       "name": "劲爆热舞 - 狂热（欧版）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Dancing Stage Fever (Europe)",
       "system": "PS1",
       "tags": [
@@ -7691,6 +8737,8 @@
     },
     {
       "name": "劲爆热舞 - 融合（欧版）（En/Fr/De/Es/It）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Dancing Stage Fusion (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -7705,6 +8753,8 @@
     },
     {
       "name": "危险女孩（欧版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Danger Girl (Europe)",
       "system": "PS1",
       "tags": [
@@ -7719,6 +8769,8 @@
     },
     {
       "name": "暗日（欧版）（En/Fr/De/Es/It/Sv）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Darklight Conflict (Europe) (En,Fr,De,Es,It,Sv)",
       "system": "PS1",
       "tags": [
@@ -7733,6 +8785,8 @@
     },
     {
       "name": "恶魔战士（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Darkstalkers - The Night Warriors (Europe)",
       "system": "PS1",
       "tags": [
@@ -7747,6 +8801,8 @@
     },
     {
       "name": "魔域幽灵 3（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Darkstalkers 3 (Europe)",
       "system": "PS1",
       "tags": [
@@ -7761,6 +8817,8 @@
     },
     {
       "name": "黑暗之石（欧版）（En/Fr/De/Es/It）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Darkstone - Evil Reigns (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -7775,6 +8833,8 @@
     },
     {
       "name": "黛夫·米拉特技自行车（欧版）",
+      "genre": "体育",
+      "subgenre": "极限运动",
       "name_en": "Dave Mirra Freestyle BMX (Europe)",
       "system": "PS1",
       "tags": [
@@ -7789,6 +8849,8 @@
     },
     {
       "name": "黛夫·米拉特技自行车 - 最强混合（欧版）",
+      "genre": "体育",
+      "subgenre": "极限运动",
       "name_en": "Dave Mirra Freestyle BMX - Maximum Remix (Europe)",
       "system": "PS1",
       "tags": [
@@ -7803,6 +8865,8 @@
     },
     {
       "name": "贝克汉姆足球（欧版）（Fr/De/Es/It）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "David Beckham Soccer (Europe) (Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -7817,6 +8881,8 @@
     },
     {
       "name": "贝克汉姆足球（欧版）",
+      "genre": "体育",
+      "subgenre": "足球",
       "name_en": "David Beckham Soccer (Europe)",
       "system": "PS1",
       "tags": [
@@ -7831,6 +8897,8 @@
     },
     {
       "name": "戴维斯杯网球（欧版）",
+      "genre": "体育",
+      "subgenre": "网球",
       "name_en": "Davis Cup Complete Tennis (Europe)",
       "system": "PS1",
       "tags": [
@@ -7845,6 +8913,8 @@
     },
     {
       "name": "冷血杀手（法版）（第 1 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "De Sang Froid (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -7860,6 +8930,8 @@
     },
     {
       "name": "冷血杀手（法版）（第 2 张盘）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "De Sang Froid (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -7875,6 +8947,8 @@
     },
     {
       "name": "死或生（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dead or Alive (Europe)",
       "system": "PS1",
       "tags": [
@@ -7889,6 +8963,8 @@
     },
     {
       "name": "核战危机 5（欧版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Defcon 5 (Europe)",
       "system": "PS1",
       "tags": [
@@ -7903,6 +8979,8 @@
     },
     {
       "name": "核战危机 5（法版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Defcon 5 (France)",
       "system": "PS1",
       "tags": [
@@ -7917,6 +8995,8 @@
     },
     {
       "name": "核战危机 5（德版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Defcon 5 (Germany)",
       "system": "PS1",
       "tags": [
@@ -7931,6 +9011,8 @@
     },
     {
       "name": "魔法方块挑战（法版）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Defi au Tetris Magique (France)",
       "system": "PS1",
       "tags": [
@@ -7945,6 +9027,8 @@
     },
     {
       "name": "三角洲部队 - 城市战争（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Delta Force Urban Warfare (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -7959,6 +9043,8 @@
     },
     {
       "name": "三角洲部队 - 城市战争（德版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Delta Force Urban Warfare (Germany)",
       "system": "PS1",
       "tags": [
@@ -7973,6 +9059,8 @@
     },
     {
       "name": "游戏试玩光盘（欧版）（En/Fr/De/Es/It）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Demo Disc (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -7986,6 +9074,8 @@
     },
     {
       "name": "Demo One 试玩合集（第 1 版）（欧版）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Demo One (Version 1) (Europe)",
       "system": "PS1",
       "tags": [
@@ -7999,6 +9089,8 @@
     },
     {
       "name": "Demo One 试玩合集（第 2 版）（欧版）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Demo One (Version 2) (Europe)",
       "system": "PS1",
       "tags": [
@@ -8013,6 +9105,8 @@
     },
     {
       "name": "Demo One 试玩合集（第 3 版）（欧版）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Demo One (Version 3) (Europe)",
       "system": "PS1",
       "tags": [
@@ -8026,6 +9120,8 @@
     },
     {
       "name": "Demo One 试玩合集（第 4 版）（欧版）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Demo One (Version 4) (Europe)",
       "system": "PS1",
       "tags": [
@@ -8039,6 +9135,8 @@
     },
     {
       "name": "Demo One 试玩合集（第 4 版）（德版）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Demo One (Version 4) (Germany)",
       "system": "PS1",
       "tags": [
@@ -8052,6 +9150,8 @@
     },
     {
       "name": "Demo One 试玩合集（第 5 版）（欧版）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Demo One (Version 5) (Europe)",
       "system": "PS1",
       "tags": [
@@ -8065,6 +9165,8 @@
     },
     {
       "name": "Demo One 试玩合集（第 6 版）（欧版）（En/Fr/De/Es/It）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Demo One (Version 6) (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -8079,6 +9181,8 @@
     },
     {
       "name": "Demo One 试玩合集（第 7 版）（欧版）（En/Fr/De/Es/It）",
+      "genre": "合集",
+      "subgenre": "试玩合集",
       "name_en": "Demo One (Version 7) (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -8092,6 +9196,8 @@
     },
     {
       "name": "毁灭赛车（欧版）（En/Fr/De/Es/It）",
+      "genre": "竞速",
+      "subgenre": "战斗竞速",
       "name_en": "Demolition Racer (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -8106,6 +9212,8 @@
     },
     {
       "name": "黑暗侵袭（欧版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Descent (Europe)",
       "system": "PS1",
       "tags": [
@@ -8120,6 +9228,8 @@
     },
     {
       "name": "黑暗侵袭 2（欧版）",
+      "genre": "射击",
+      "subgenre": "飞行射击",
       "name_en": "Descent II (Europe)",
       "system": "PS1",
       "tags": [
@@ -8134,6 +9244,8 @@
     },
     {
       "name": "军马（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Destrega (Europe)",
       "system": "PS1",
       "tags": [
@@ -8148,6 +9260,8 @@
     },
     {
       "name": "军马（德版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Destrega (Germany)",
       "system": "PS1",
       "tags": [
@@ -8162,6 +9276,8 @@
     },
     {
       "name": "军马（意版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Destrega (Italy)",
       "system": "PS1",
       "tags": [
@@ -8176,6 +9292,8 @@
     },
     {
       "name": "军马（西班牙版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Destrega (Spain)",
       "system": "PS1",
       "tags": [
@@ -8190,6 +9308,8 @@
     },
     {
       "name": "德比毁灭赛车（欧版）",
+      "genre": "竞速",
+      "subgenre": "战斗竞速",
       "name_en": "Destruction Derby (Europe)",
       "system": "PS1",
       "tags": [
@@ -8204,6 +9324,8 @@
     },
     {
       "name": "毁灭大赛车 2（欧版）",
+      "genre": "竞速",
+      "subgenre": "战斗竞速",
       "name_en": "Destruction Derby 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -8218,6 +9340,8 @@
     },
     {
       "name": "毁灭德比：Raw（欧版）（En/Fr/De/Es/It）",
+      "genre": "竞速",
+      "subgenre": "战斗竞速",
       "name_en": "Destruction Derby Raw (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -8232,6 +9356,8 @@
     },
     {
       "name": "简单1500系列 - 拼图 2（欧版）",
+      "genre": "益智",
+      "subgenre": "拼图",
       "name_en": "Destructo 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -8246,6 +9372,8 @@
     },
     {
       "name": "芭比娃娃侦探 - 神秘游轮（欧版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Detective Barbie - The Mystery Cruise (Europe)",
       "system": "PS1",
       "tags": [
@@ -8260,6 +9388,8 @@
     },
     {
       "name": "小鼠侦探绘图（欧版）（En/Fr/De）",
+      "genre": "教育",
+      "subgenre": "绘画",
       "name_en": "Detective Mouse (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -8274,6 +9404,8 @@
     },
     {
       "name": "骰子热爆（欧版）（En/Fr/De/Es/It）",
+      "genre": "益智",
+      "subgenre": "消除",
       "name_en": "Devil Dice (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -8288,6 +9420,8 @@
     },
     {
       "name": "刻命馆（欧版）（En/Fr/De）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Devil's Deception (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -8302,6 +9436,8 @@
     },
     {
       "name": "德克斯特的实验室（欧版）（Fr/De）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Dexter's Laboratory - Mandark's Lab (Europe) (Fr,De)",
       "system": "PS1",
       "tags": [
@@ -8316,6 +9452,8 @@
     },
     {
       "name": "德克斯特的实验室（欧版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Dexter's Laboratory - Mandark's Lab (Europe)",
       "system": "PS1",
       "tags": [
@@ -8330,6 +9468,8 @@
     },
     {
       "name": "暗黑破坏神（欧版）（En/Fr/De/Sv）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Diablo (Europe) (En,Fr,De,Sv)",
       "system": "PS1",
       "tags": [
@@ -8344,6 +9484,7 @@
     },
     {
       "name": "虎胆龙威 - 三部曲（欧版）（En/Fr/De/Es/It/Sv）",
+      "genre": "动作",
       "name_en": "Die Hard Trilogy (Europe) (En,Fr,De,Es,It,Sv)",
       "system": "PS1",
       "tags": [
@@ -8358,6 +9499,7 @@
     },
     {
       "name": "虎胆龙威 2 - 狂扫拉斯维加斯（欧版）",
+      "genre": "动作",
       "name_en": "Die Hard Trilogy 2 - Viva Las Vegas (Europe)",
       "system": "PS1",
       "tags": [
@@ -8372,6 +9514,7 @@
     },
     {
       "name": "虎胆龙威 2 - 狂扫拉斯维加斯（法版）",
+      "genre": "动作",
       "name_en": "Die Hard Trilogy 2 - Viva Las Vegas (France)",
       "system": "PS1",
       "tags": [
@@ -8386,6 +9529,7 @@
     },
     {
       "name": "虎胆龙威 2 - 狂扫拉斯维加斯（德版）",
+      "genre": "动作",
       "name_en": "Die Hard Trilogy 2 - Viva Las Vegas (Germany)",
       "system": "PS1",
       "tags": [
@@ -8400,6 +9544,7 @@
     },
     {
       "name": "虎胆龙威 2 - 狂扫拉斯维加斯（意版）",
+      "genre": "动作",
       "name_en": "Die Hard Trilogy 2 - Viva Las Vegas (Italy)",
       "system": "PS1",
       "tags": [
@@ -8414,6 +9559,8 @@
     },
     {
       "name": "数码暴龙 - 卡片战斗（欧版）",
+      "genre": "棋牌",
+      "subgenre": "卡牌",
       "name_en": "Digimon Digital Card Battle (Europe)",
       "system": "PS1",
       "tags": [
@@ -8428,6 +9575,8 @@
     },
     {
       "name": "格斗数码暴龙（欧版）（En/Fr/De/Es/It）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Digimon Rumble Arena (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -8442,6 +9591,8 @@
     },
     {
       "name": "数码宝贝世界（欧版）",
+      "genre": "角色扮演",
+      "subgenre": "养成角色扮演",
       "name_en": "Digimon World (Europe)",
       "system": "PS1",
       "tags": [
@@ -8456,6 +9607,8 @@
     },
     {
       "name": "数码宝贝世界（法版）",
+      "genre": "角色扮演",
+      "subgenre": "养成角色扮演",
       "name_en": "Digimon World (France)",
       "system": "PS1",
       "tags": [
@@ -8470,6 +9623,8 @@
     },
     {
       "name": "数码宝贝世界（德版）",
+      "genre": "角色扮演",
+      "subgenre": "养成角色扮演",
       "name_en": "Digimon World (Germany)",
       "system": "PS1",
       "tags": [
@@ -8484,6 +9639,8 @@
     },
     {
       "name": "数码宝贝世界（西班牙版）",
+      "genre": "角色扮演",
+      "subgenre": "养成角色扮演",
       "name_en": "Digimon World (Spain)",
       "system": "PS1",
       "tags": [
@@ -8498,6 +9655,8 @@
     },
     {
       "name": "数码宝贝世界 2003（欧版）（En/Fr/De/Es/It）",
+      "genre": "角色扮演",
+      "subgenre": "回合制角色扮演",
       "name_en": "Digimon World 2003 (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -8512,6 +9671,8 @@
     },
     {
       "name": "恐龙危机 2（欧版）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Dino Crisis 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -8526,6 +9687,8 @@
     },
     {
       "name": "恐龙危机 2（法版）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Dino Crisis 2 (France)",
       "system": "PS1",
       "tags": [
@@ -8540,6 +9703,8 @@
     },
     {
       "name": "恐龙危机 2（德版）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Dino Crisis 2 (Germany)",
       "system": "PS1",
       "tags": [
@@ -8554,6 +9719,8 @@
     },
     {
       "name": "恐龙危机 2（西班牙版）",
+      "genre": "冒险",
+      "subgenre": "生存恐怖",
       "name_en": "Dino Crisis 2 (Spain)",
       "system": "PS1",
       "tags": [
@@ -8568,6 +9735,8 @@
     },
     {
       "name": "恐龙派对（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "休闲",
+      "subgenre": "派对",
       "name_en": "Dinomaster Party (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -8582,6 +9751,8 @@
     },
     {
       "name": "恐龙绘图（欧版）（En/Fr/De）",
+      "genre": "教育",
+      "subgenre": "绘画",
       "name_en": "Dinosaurs (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -8596,6 +9767,8 @@
     },
     {
       "name": "碟形世界 2 - 失踪者（欧版）（En/Es/It）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Discworld II - Missing Presumed...! (Europe) (En,Es,It)",
       "system": "PS1",
       "tags": [
@@ -8610,6 +9783,8 @@
     },
     {
       "name": "碟形世界 2 - 失踪者（法版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Discworld II - Mortellement Votre (France)",
       "system": "PS1",
       "tags": [
@@ -8624,6 +9799,8 @@
     },
     {
       "name": "碟形世界 2 - 失踪者（德版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Discworld II - Vermutlich vermisst...! (Germany)",
       "system": "PS1",
       "tags": [
@@ -8638,6 +9815,8 @@
     },
     {
       "name": "碟形世界 - 黑色（欧版）（En/Es/It）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Discworld Noir (Europe) (En,Es,It)",
       "system": "PS1",
       "tags": [
@@ -8652,6 +9831,8 @@
     },
     {
       "name": "碟形世界 - 黑色（德版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Discworld Noir (Germany)",
       "system": "PS1",
       "tags": [
@@ -8666,6 +9847,8 @@
     },
     {
       "name": "迪士尼大力士历险记（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Action Game Disney Presenta Hercules (Italy)",
       "system": "PS1",
       "tags": [
@@ -8680,6 +9863,8 @@
     },
     {
       "name": "迪士尼阿拉丁 - 纳斯拉的报复（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Aladdin - La Revanche de Nasira (France)",
       "system": "PS1",
       "tags": [
@@ -8694,6 +9879,8 @@
     },
     {
       "name": "迪士尼阿拉丁 - 纳斯拉的报复（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Aladdin - La Vendetta di Nasira (Italy)",
       "system": "PS1",
       "tags": [
@@ -8708,6 +9895,8 @@
     },
     {
       "name": "迪士尼阿拉丁 - 纳斯拉的报复（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Aladdin - La Venganza de Nasira (Spain)",
       "system": "PS1",
       "tags": [
@@ -8722,6 +9911,8 @@
     },
     {
       "name": "迪士尼亚特兰蒂斯 - 失落的帝国（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Atlantide - L'Empire Perdu (France)",
       "system": "PS1",
       "tags": [
@@ -8736,6 +9927,8 @@
     },
     {
       "name": "迪士尼亚特兰蒂斯 - 失落的帝国（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Atlantis - El Imperio Perdido (Spain)",
       "system": "PS1",
       "tags": [
@@ -8750,6 +9943,8 @@
     },
     {
       "name": "迪士尼亚特兰蒂斯 - 失落的帝国（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Atlantis - L'Impero Perduto (Italy)",
       "system": "PS1",
       "tags": [
@@ -8764,6 +9959,8 @@
     },
     {
       "name": "小飞侠 - 重返梦幻岛（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Aventuras de Peter Pan en el Pais de Nunca Jamas (Spain)",
       "system": "PS1",
       "tags": [
@@ -8778,6 +9975,8 @@
     },
     {
       "name": "迪士尼有趣的游乐园（法版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Disney Dingo Une Journee de Dingue! (France)",
       "system": "PS1",
       "tags": [
@@ -8792,6 +9991,8 @@
     },
     {
       "name": "迪士尼的恐龙（法版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney Dinosaure (France)",
       "system": "PS1",
       "tags": [
@@ -8806,6 +10007,8 @@
     },
     {
       "name": "迪士尼的恐龙（意版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney Dinosauri (Italy)",
       "system": "PS1",
       "tags": [
@@ -8820,6 +10023,8 @@
     },
     {
       "name": "迪士尼的恐龙（西班牙版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney Dinosaurio (Spain)",
       "system": "PS1",
       "tags": [
@@ -8834,6 +10039,8 @@
     },
     {
       "name": "迪士尼变身国王（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney El Emperador y sus Locuras (Spain)",
       "system": "PS1",
       "tags": [
@@ -8848,6 +10055,8 @@
     },
     {
       "name": "迪士尼工作室 - 花木兰的故事（法版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Disney Fais Ton Histoire! Mulan (France)",
       "system": "PS1",
       "tags": [
@@ -8862,6 +10071,8 @@
     },
     {
       "name": "迪士尼：森林王子（意版）",
+      "genre": "音乐",
+      "subgenre": "节奏",
       "name_en": "Disney Il Libro della Giungla (Italy)",
       "system": "PS1",
       "tags": [
@@ -8875,6 +10086,8 @@
     },
     {
       "name": "迪士尼金银岛（意版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney Il Pianeta del Tesoro (Italy)",
       "system": "PS1",
       "tags": [
@@ -8889,6 +10102,8 @@
     },
     {
       "name": "迪士尼狮子王 2 - 辛巴的冒险（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Il Re Leone - La Grande Avventura di Simba (Italy)",
       "system": "PS1",
       "tags": [
@@ -8903,6 +10118,8 @@
     },
     {
       "name": "迪士尼大力士历险记（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Jeu D'Action Disney Presente Hercule (France)",
       "system": "PS1",
       "tags": [
@@ -8917,6 +10134,8 @@
     },
     {
       "name": "迪士尼大力士历险记（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Juego de Accion Disney Presenta Hercules (Spain)",
       "system": "PS1",
       "tags": [
@@ -8931,6 +10150,8 @@
     },
     {
       "name": "迪士尼变身国王（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Kuzco - L'Empereur Megalo (France)",
       "system": "PS1",
       "tags": [
@@ -8945,6 +10166,8 @@
     },
     {
       "name": "迪士尼小美人鱼 2（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney La Petite Sirene 2 (France)",
       "system": "PS1",
       "tags": [
@@ -8959,6 +10182,8 @@
     },
     {
       "name": "迪士尼金银岛（法版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney La Planete au Tresor (France)",
       "system": "PS1",
       "tags": [
@@ -8973,6 +10198,8 @@
     },
     {
       "name": "迪士尼小美人鱼 2（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney La Sirenetta II (Italy)",
       "system": "PS1",
       "tags": [
@@ -8987,6 +10214,8 @@
     },
     {
       "name": "迪士尼小美人鱼 2（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney La Sirenita 2 (Spain)",
       "system": "PS1",
       "tags": [
@@ -9001,6 +10230,8 @@
     },
     {
       "name": "迪士尼有趣的游乐园（西班牙版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Disney La Super-Diver Casa de Goofy (Spain)",
       "system": "PS1",
       "tags": [
@@ -9015,6 +10246,8 @@
     },
     {
       "name": "迪士尼变身国王（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Le Follie Dell'Imperatore (Italy)",
       "system": "PS1",
       "tags": [
@@ -9029,6 +10262,8 @@
     },
     {
       "name": "迪士尼学习 - 米奇上学准备（欧版）（En/Fr/De/Es/It/Nl）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Disney Learning - Mickey (Europe) (En,Fr,De,Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -9043,6 +10278,8 @@
     },
     {
       "name": "迪士尼学习 - 小熊维尼上幼儿园（欧版）（En/Fr/De/It/Nl/Sv/Da）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Disney Learning - Winnie the Pooh (Europe) (En,Fr,De,It,Nl,Sv,Da)",
       "system": "PS1",
       "tags": [
@@ -9057,6 +10294,8 @@
     },
     {
       "name": "迪士尼星际宝贝（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Lilo & Stitch - Grossi Guai alle Hawaii (Italy)",
       "system": "PS1",
       "tags": [
@@ -9071,6 +10310,8 @@
     },
     {
       "name": "迪士尼星际宝贝（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Lilo & Stitch - Ouragan sur Hawai (France)",
       "system": "PS1",
       "tags": [
@@ -9085,6 +10326,8 @@
     },
     {
       "name": "迪士尼星际宝贝（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Lilo & Stitch en Problemas en el Paraiso (Spain)",
       "system": "PS1",
       "tags": [
@@ -9099,6 +10342,8 @@
     },
     {
       "name": "迪士尼唐老鸭（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Pato Donald - Cuac Attack (Spain)",
       "system": "PS1",
       "tags": [
@@ -9113,6 +10358,8 @@
     },
     {
       "name": "小飞侠 - 重返梦幻岛（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Peter Pan - Aventures au Pays Imaginaire (France)",
       "system": "PS1",
       "tags": [
@@ -9127,6 +10374,8 @@
     },
     {
       "name": "小飞侠 - 重返梦幻岛（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Peter Pan - L'Avventura nell'Isola che non c'e (Italy)",
       "system": "PS1",
       "tags": [
@@ -9141,6 +10390,8 @@
     },
     {
       "name": "迪士尼有趣的游乐园（意版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Disney Pippo Giochi Pazzi (Italy)",
       "system": "PS1",
       "tags": [
@@ -9155,6 +10406,8 @@
     },
     {
       "name": "迪士尼小熊维尼的派对游戏 - 寻找宝藏（意版）",
+      "genre": "休闲",
+      "subgenre": "派对",
       "name_en": "Disney Pooh e Tigro! E Qui la Festa (Italy)",
       "system": "PS1",
       "tags": [
@@ -9169,6 +10422,8 @@
     },
     {
       "name": "迪士尼 - 跳跳虎历险记（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Tigger tras un Bote de Miel (Spain)",
       "system": "PS1",
       "tags": [
@@ -9183,6 +10438,8 @@
     },
     {
       "name": "迪士尼 - 跳跳虎历险记（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Tigro e la Caccia al Miele (Italy)",
       "system": "PS1",
       "tags": [
@@ -9197,6 +10454,8 @@
     },
     {
       "name": "迪士尼小熊维尼的派对游戏 - 寻找宝藏（西班牙版）",
+      "genre": "休闲",
+      "subgenre": "派对",
       "name_en": "Disney Ven a la Fiesta! con Winnie the Pooh (Spain)",
       "system": "PS1",
       "tags": [
@@ -9211,6 +10470,8 @@
     },
     {
       "name": "迪士尼 - 跳跳虎历险记（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney Winnie l'Ourson - La Chasse au Miel de Tigrou (France)",
       "system": "PS1",
       "tags": [
@@ -9225,6 +10486,8 @@
     },
     {
       "name": "迪士尼狮子王 2 - 辛巴的冒险（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney le Roi Lion - La Formidable Aventure de Simba (France)",
       "system": "PS1",
       "tags": [
@@ -9239,6 +10502,8 @@
     },
     {
       "name": "迪士尼大力士历险记（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Action Game featuring Hercules (Europe)",
       "system": "PS1",
       "tags": [
@@ -9253,6 +10518,8 @@
     },
     {
       "name": "迪士尼大力士历险记（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Action Game met Hercules (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9267,6 +10534,8 @@
     },
     {
       "name": "迪士尼大力士历险记（瑞典版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Action spel med Herkules (Sweden)",
       "system": "PS1",
       "tags": [
@@ -9281,6 +10550,8 @@
     },
     {
       "name": "迪士尼阿拉丁 - 纳斯拉的报复（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Aladdin in Nasira's Revenge (Europe)",
       "system": "PS1",
       "tags": [
@@ -9295,6 +10566,8 @@
     },
     {
       "name": "迪士尼阿拉丁 - 纳斯拉的报复（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Aladdin in Nasira's Wraak (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9309,6 +10582,8 @@
     },
     {
       "name": "迪士尼亚特兰蒂斯 - 失落的帝国（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Atlantis - De Verzonken Stad (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9323,6 +10598,8 @@
     },
     {
       "name": "迪士尼亚特兰蒂斯 - 失落的帝国（瑞典版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Atlantis - En foersvunnen vaerld (Sweden)",
       "system": "PS1",
       "tags": [
@@ -9337,6 +10614,8 @@
     },
     {
       "name": "迪士尼亚特兰蒂斯 - 失落的帝国（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Atlantis - The Lost Empire (Europe)",
       "system": "PS1",
       "tags": [
@@ -9351,6 +10630,8 @@
     },
     {
       "name": "迪士尼小美人鱼 2（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's De Kleine Zeemeermin II (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9365,6 +10646,8 @@
     },
     {
       "name": "迪士尼狮子王 2 - 辛巴的冒险（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's De Leeuwenkoning - Simba's Machtige Avontuur (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9379,6 +10662,8 @@
     },
     {
       "name": "迪士尼的恐龙（欧版）（En/Nl/Sv/No/Da/Fi）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney's Dinosaur (Europe) (En,Nl,Sv,No,Da,Fi)",
       "system": "PS1",
       "tags": [
@@ -9393,6 +10678,8 @@
     },
     {
       "name": "迪士尼的恐龙（德版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney's Dinosaurier (Germany)",
       "system": "PS1",
       "tags": [
@@ -9407,6 +10694,8 @@
     },
     {
       "name": "迪士尼唐老鸭（欧版）（En/Fr/De/It）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Donald Duck - Quack Attack (Europe) (En,Fr,De,It)",
       "system": "PS1",
       "tags": [
@@ -9421,6 +10710,8 @@
     },
     {
       "name": "迪士尼唐老鸭（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Donald Duck - Quack Attack (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9435,6 +10726,8 @@
     },
     {
       "name": "迪士尼唐老鸭（Scandinavia）（Sv/No/Da/Fi）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Donald Duck - Quack Attack (Scandinavia) (Sv,No,Da,Fi)",
       "system": "PS1",
       "tags": [
@@ -9449,6 +10742,8 @@
     },
     {
       "name": "迪士尼有趣的游乐园（欧版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Disney's Goofy's Fun House (Europe)",
       "system": "PS1",
       "tags": [
@@ -9463,6 +10758,8 @@
     },
     {
       "name": "迪士尼有趣的游乐园（德版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Disney's Goofy's Fun House (Germany)",
       "system": "PS1",
       "tags": [
@@ -9477,6 +10774,8 @@
     },
     {
       "name": "迪士尼变身国王（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Keizer Kuzco (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9491,6 +10790,8 @@
     },
     {
       "name": "迪士尼星际宝贝（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Lilo & Stitch - Heisa op Hawai (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9505,6 +10806,8 @@
     },
     {
       "name": "迪士尼星际宝贝（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Lilo & Stitch - Trouble in Paradise (Europe)",
       "system": "PS1",
       "tags": [
@@ -9519,6 +10822,8 @@
     },
     {
       "name": "迪士尼小熊维尼的派对游戏 - 寻找宝藏（欧版）",
+      "genre": "休闲",
+      "subgenre": "派对",
       "name_en": "Disney's Party Time with Winnie the Pooh (Europe)",
       "system": "PS1",
       "tags": [
@@ -9533,6 +10838,8 @@
     },
     {
       "name": "迪士尼小熊维尼的派对游戏 - 寻找宝藏（德版）",
+      "genre": "休闲",
+      "subgenre": "派对",
       "name_en": "Disney's Party mit Winnie Puuh (Germany)",
       "system": "PS1",
       "tags": [
@@ -9547,6 +10854,8 @@
     },
     {
       "name": "小飞侠 - 重返梦幻岛（欧版）（试玩版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Peter Pan - Adventures in Never Land (Europe) (Demo)",
       "system": "PS1",
       "tags": [
@@ -9562,6 +10871,8 @@
     },
     {
       "name": "小飞侠 - 重返梦幻岛（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Peter Pan - Adventures in Never Land (Europe)",
       "system": "PS1",
       "tags": [
@@ -9576,6 +10887,8 @@
     },
     {
       "name": "小飞侠 - 重返梦幻岛（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Peter Pan - Avonturen in Nooitgedachtland (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9590,6 +10903,8 @@
     },
     {
       "name": "迪士尼金银岛（荷兰版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney's Piratenplaneet - De Schat van Kapitein Flint (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9604,6 +10919,8 @@
     },
     {
       "name": "迪士尼金银岛（瑞典版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney's Skattkammarplaneten (Sweden)",
       "system": "PS1",
       "tags": [
@@ -9618,6 +10935,8 @@
     },
     {
       "name": "迪士尼小熊维尼的派对游戏 - 寻找宝藏（荷兰版）",
+      "genre": "休闲",
+      "subgenre": "派对",
       "name_en": "Disney's Spelen met Winnie de Poeh en zijn Vriendjes! (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9632,6 +10951,8 @@
     },
     {
       "name": "迪士尼 - 跳跳虎历险记（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Teigetjes Honingjacht (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9646,6 +10967,8 @@
     },
     {
       "name": "迪士尼变身国王（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's The Emperor's New Groove (Europe)",
       "system": "PS1",
       "tags": [
@@ -9660,6 +10983,8 @@
     },
     {
       "name": "迪士尼狮子王 2 - 辛巴的冒险（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's The Lion King - Simba's Mighty Adventure (Europe)",
       "system": "PS1",
       "tags": [
@@ -9674,6 +10999,8 @@
     },
     {
       "name": "迪士尼小美人鱼 2（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's The Little Mermaid II (Europe)",
       "system": "PS1",
       "tags": [
@@ -9688,6 +11015,8 @@
     },
     {
       "name": "迪士尼 - 跳跳虎历险记（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney's Tigger's Honey Hunt (Europe)",
       "system": "PS1",
       "tags": [
@@ -9702,6 +11031,8 @@
     },
     {
       "name": "迪士尼金银岛（欧版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disney's Treasure Planet (Europe)",
       "system": "PS1",
       "tags": [
@@ -9716,6 +11047,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 虫虫特工队（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar A Bug's Life (Europe)",
       "system": "PS1",
       "tags": [
@@ -9730,6 +11063,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 虫虫特工队（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar A Bug's Life (France)",
       "system": "PS1",
       "tags": [
@@ -9744,6 +11079,8 @@
     },
     {
       "name": "虫虫特工队：活动中心（欧版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Disney-Pixar A Bug's Life - Disney's Activity Centre (Europe)",
       "system": "PS1",
       "tags": [
@@ -9758,6 +11095,8 @@
     },
     {
       "name": "虫虫特工队：绘画与游戏（德版）",
+      "genre": "教育",
+      "subgenre": "绘画",
       "name_en": "Disney-Pixar A Bug's Life - Disneys Malen und Spielen (Germany)",
       "system": "PS1",
       "tags": [
@@ -9772,6 +11111,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 虫虫特工队（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar A Bug's Life - Megaminimondo (Italy)",
       "system": "PS1",
       "tags": [
@@ -9786,6 +11127,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 虫虫特工队（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Bichos Una Aventura en Miniatura (Spain)",
       "system": "PS1",
       "tags": [
@@ -9800,6 +11143,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 巴斯光年呼叫星际总部（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Buzz Lightyear da Commando Stellare (Italy)",
       "system": "PS1",
       "tags": [
@@ -9814,6 +11159,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 巴斯光年呼叫星际总部（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Buzz Lightyear of Star Command (Europe)",
       "system": "PS1",
       "tags": [
@@ -9828,6 +11175,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 巴斯光年呼叫星际总部（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Captain Buzz Lightyear - Star Command (Germany)",
       "system": "PS1",
       "tags": [
@@ -9842,6 +11191,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 虫虫特工队（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Das grosse Krabbeln (Germany)",
       "system": "PS1",
       "tags": [
@@ -9856,6 +11207,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 怪兽电力公司（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Die Monster AG - Schreckens-Insel (Germany)",
       "system": "PS1",
       "tags": [
@@ -9870,6 +11223,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 虫虫特工队（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Een Luizenleven (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9884,6 +11239,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 虫虫特工队（瑞典版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Ett smakryps liv (Sweden)",
       "system": "PS1",
       "tags": [
@@ -9898,6 +11255,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 巴斯光年呼叫星际总部（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Les Aventures de Buzz L'Eclair (France)",
       "system": "PS1",
       "tags": [
@@ -9912,6 +11271,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 怪兽电力公司（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Monster & Co. - L'Isola dello Spavento (Italy)",
       "system": "PS1",
       "tags": [
@@ -9926,6 +11287,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 怪兽电力公司（挪威版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Monsterbedriften - Skrekkoya (Norway)",
       "system": "PS1",
       "tags": [
@@ -9940,6 +11303,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 怪兽电力公司（芬兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Monsterit Oy - Saeikkysaari (Finland)",
       "system": "PS1",
       "tags": [
@@ -9954,6 +11319,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 怪兽电力公司（荷兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Monsters en Co. - Schrik Eiland (Netherlands)",
       "system": "PS1",
       "tags": [
@@ -9968,6 +11335,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 怪兽电力公司（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Monsters, Inc. - Scare Island (Europe)",
       "system": "PS1",
       "tags": [
@@ -9982,6 +11351,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 怪兽电力公司（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Monstres & Cie - L'Ile de l'Epouvante (France)",
       "system": "PS1",
       "tags": [
@@ -9996,6 +11367,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 怪兽电力公司（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Monstruos, S.A. - Isla de los Sustos (Spain)",
       "system": "PS1",
       "tags": [
@@ -10010,6 +11383,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 玩具总动员 2（西班牙版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Toy Story 2 - Buzz Lightyear al Rescate! (Spain)",
       "system": "PS1",
       "tags": [
@@ -10024,6 +11399,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 玩具总动员 2（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Toy Story 2 - Buzz Lightyear eilt zur Hilfe! (Germany)",
       "system": "PS1",
       "tags": [
@@ -10038,6 +11415,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 玩具总动员 2（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (Europe)",
       "system": "PS1",
       "tags": [
@@ -10052,6 +11431,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 玩具总动员 2（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Toy Story 2 - Buzz l'Eclair a la Rescousse! (France)",
       "system": "PS1",
       "tags": [
@@ -10066,6 +11447,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 玩具总动员 2（意版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disney-Pixar Toy Story 2 - Woody e Buzz alla riscossa! (Italy)",
       "system": "PS1",
       "tags": [
@@ -10080,6 +11463,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 玩具总动员赛车（欧版）（Es/It/Nl）",
+      "genre": "竞速",
+      "subgenre": "卡丁车",
       "name_en": "Disney-Pixar Toy Story Racer (Europe) (Es,It,Nl)",
       "system": "PS1",
       "tags": [
@@ -10094,6 +11479,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 玩具总动员赛车（欧版）（Fr/De）",
+      "genre": "竞速",
+      "subgenre": "卡丁车",
       "name_en": "Disney-Pixar Toy Story Racer (Europe) (Fr,De)",
       "system": "PS1",
       "tags": [
@@ -10108,6 +11495,8 @@
     },
     {
       "name": "迪士尼皮克斯 - 玩具总动员赛车（欧版）",
+      "genre": "竞速",
+      "subgenre": "卡丁车",
       "name_en": "Disney-Pixar Toy Story Racer (Europe)",
       "system": "PS1",
       "tags": [
@@ -10122,6 +11511,8 @@
     },
     {
       "name": "迪士尼亚特兰蒂斯 - 失落的帝国（芬兰版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneyn Atlantis - Kadonnut Kaupunki (Finland)",
       "system": "PS1",
       "tags": [
@@ -10136,6 +11527,8 @@
     },
     {
       "name": "迪士尼阿拉丁 - 纳斯拉的报复（挪威版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Aladdin - Nasiras Hevn (Norway)",
       "system": "PS1",
       "tags": [
@@ -10150,6 +11543,8 @@
     },
     {
       "name": "迪士尼阿拉丁 - 纳斯拉的报复（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Aladdin - Nasiras Rache (Germany)",
       "system": "PS1",
       "tags": [
@@ -10164,6 +11559,8 @@
     },
     {
       "name": "迪士尼阿拉丁 - 纳斯拉的报复（瑞典版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Aladdin - Nasiras haemnd (Sweden)",
       "system": "PS1",
       "tags": [
@@ -10178,6 +11575,8 @@
     },
     {
       "name": "迪士尼小美人鱼 2（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Arielle 2 (Germany)",
       "system": "PS1",
       "tags": [
@@ -10192,6 +11591,8 @@
     },
     {
       "name": "迪士尼亚特兰蒂斯 - 失落的帝国（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Atlantis - Das Geheimnis der verlorenen Stadt (Germany)",
       "system": "PS1",
       "tags": [
@@ -10206,6 +11607,8 @@
     },
     {
       "name": "迪士尼亚特兰蒂斯 - 失落的帝国（挪威版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Atlantis - En Forsvunnet Verden (Norway)",
       "system": "PS1",
       "tags": [
@@ -10220,6 +11623,8 @@
     },
     {
       "name": "迪士尼狮子王 2 - 辛巴的冒险（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Der Koenig der Loewen - Simbas grosses Abenteuer (Germany)",
       "system": "PS1",
       "tags": [
@@ -10234,6 +11639,8 @@
     },
     {
       "name": "迪士尼金银岛（德版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Disneys Der Schatzplanet (Germany)",
       "system": "PS1",
       "tags": [
@@ -10248,6 +11655,8 @@
     },
     {
       "name": "迪士尼变身国王（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Ein Koenigreich fuer ein Lama (Germany)",
       "system": "PS1",
       "tags": [
@@ -10262,6 +11671,8 @@
     },
     {
       "name": "迪士尼变身国王（挪威版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Et Kongerike for en Lama (Norway)",
       "system": "PS1",
       "tags": [
@@ -10276,6 +11687,8 @@
     },
     {
       "name": "迪士尼大力士历险记（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Hercules Action-Spiel (Germany)",
       "system": "PS1",
       "tags": [
@@ -10290,6 +11703,8 @@
     },
     {
       "name": "迪士尼星际宝贝（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Lilo & Stitch - Zoff auf Hawaii (Germany)",
       "system": "PS1",
       "tags": [
@@ -10304,6 +11719,8 @@
     },
     {
       "name": "小飞侠 - 重返梦幻岛（挪威版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Peter Pan - Eventyr i Drommeland (Norway)",
       "system": "PS1",
       "tags": [
@@ -10318,6 +11735,8 @@
     },
     {
       "name": "小飞侠 - 重返梦幻岛（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Peter Pan - Rueckkehr nach Nimmerland (Germany)",
       "system": "PS1",
       "tags": [
@@ -10332,6 +11751,8 @@
     },
     {
       "name": "迪士尼 - 跳跳虎历险记（德版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Disneys Tiggers Honigjagd (Germany)",
       "system": "PS1",
       "tags": [
@@ -10346,6 +11767,7 @@
     },
     {
       "name": "心灵异能（欧版）",
+      "genre": "动作",
       "name_en": "Disruptor (Europe)",
       "system": "PS1",
       "tags": [
@@ -10360,6 +11782,7 @@
     },
     {
       "name": "心灵异能（法版）",
+      "genre": "动作",
       "name_en": "Disruptor (France)",
       "system": "PS1",
       "tags": [
@@ -10374,6 +11797,7 @@
     },
     {
       "name": "心灵异能（德版）",
+      "genre": "动作",
       "name_en": "Disruptor (Germany)",
       "system": "PS1",
       "tags": [
@@ -10388,6 +11812,7 @@
     },
     {
       "name": "海豚梦（欧版）（En/Fr/De）",
+      "genre": "冒险",
       "name_en": "Diver's Dream (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -10402,6 +11827,8 @@
     },
     {
       "name": "碰碰车竞技场（欧版）",
+      "genre": "动作",
+      "subgenre": "对战动作",
       "name_en": "Dodgem Arena (Europe)",
       "system": "PS1",
       "tags": [
@@ -10416,6 +11843,8 @@
     },
     {
       "name": "毁灭战士（欧版）（EDC）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Doom (Europe) (EDC)",
       "system": "PS1",
       "tags": [
@@ -10430,6 +11859,8 @@
     },
     {
       "name": "毁灭战士（欧版）（无 EDC）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Doom (Europe) (No EDC)",
       "system": "PS1",
       "tags": [
@@ -10444,6 +11875,8 @@
     },
     {
       "name": "毁灭战士（欧版）（One Level Demo Disc）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Doom (Europe) (One Level Demo Disc)",
       "system": "PS1",
       "tags": [
@@ -10458,6 +11891,8 @@
     },
     {
       "name": "小冒险家多拉（欧版）",
+      "genre": "教育",
+      "subgenre": "学习",
       "name_en": "Dora the Explorer - Barnyard Buddies (Europe)",
       "system": "PS1",
       "tags": [
@@ -10472,6 +11907,8 @@
     },
     {
       "name": "双重人生（欧版）（试玩版）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "Double Life (Europe) (Demo)",
       "system": "PS1",
       "tags": [
@@ -10486,6 +11923,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（意版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - La Risurrezione (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10501,6 +11940,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（意版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - La Risurrezione (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10516,6 +11957,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（西班牙版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - Resurreccion (Spain) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10531,6 +11974,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（西班牙版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - Resurreccion (Spain) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10546,6 +11991,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（法版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - Resurrection (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10561,6 +12008,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（法版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - Resurrection (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10576,6 +12025,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（德版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - Resurrection (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10591,6 +12042,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（德版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - Resurrection (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10606,6 +12059,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（欧版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - The Resurrection (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10621,6 +12076,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 魔体复活（欧版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula - The Resurrection (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10636,6 +12093,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（德版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - Die letzte Zufluchtsstaette (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10651,6 +12110,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（德版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - Die letzte Zufluchtsstaette (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10666,6 +12127,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（西班牙版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - El Ultimo Santuario (Spain) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10681,6 +12144,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（西班牙版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - El Ultimo Santuario (Spain) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10696,6 +12161,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（意版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - L'Ultimo Santuario (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10711,6 +12178,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（意版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - L'Ultimo Santuario (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10726,6 +12195,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（法版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - Le Dernier Sanctuaire (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10741,6 +12212,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（法版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - Le Dernier Sanctuaire (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10756,6 +12229,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（欧版）（第 1 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - The Last Sanctuary (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10771,6 +12246,8 @@
     },
     {
       "name": "吸血鬼德古拉 - 最终圣坛（欧版）（第 2 张盘）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Dracula 2 - The Last Sanctuary (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10786,6 +12263,8 @@
     },
     {
       "name": "龙珠 - 决战最终回合（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball - Final Bout (Europe)",
       "system": "PS1",
       "tags": [
@@ -10800,6 +12279,8 @@
     },
     {
       "name": "龙珠 - 决战最终回合（法版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball - Final Bout (France)",
       "system": "PS1",
       "tags": [
@@ -10814,6 +12295,8 @@
     },
     {
       "name": "龙珠 - 决战最终回合（德版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball - Final Bout (Germany)",
       "system": "PS1",
       "tags": [
@@ -10828,6 +12311,8 @@
     },
     {
       "name": "龙珠 - 决战最终回合（意版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball - Final Bout (Italy)",
       "system": "PS1",
       "tags": [
@@ -10842,6 +12327,8 @@
     },
     {
       "name": "龙珠 - 决战最终回合（西班牙版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball - Final Bout (Spain)",
       "system": "PS1",
       "tags": [
@@ -10856,6 +12343,8 @@
     },
     {
       "name": "龙珠 Z - 最终战役 22（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball Z - Ultimate Battle 22 (Europe)",
       "system": "PS1",
       "tags": [
@@ -10870,6 +12359,8 @@
     },
     {
       "name": "龙珠 Z - 最终战役 22（法版）（EDC）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball Z - Ultimate Battle 22 (France) (EDC)",
       "system": "PS1",
       "tags": [
@@ -10884,6 +12375,8 @@
     },
     {
       "name": "龙珠 Z - 最终战役 22（法版）（无 EDC）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball Z - Ultimate Battle 22 (France) (No EDC)",
       "system": "PS1",
       "tags": [
@@ -10898,6 +12391,8 @@
     },
     {
       "name": "龙珠 Z - 最终战役 22（德版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball Z - Ultimate Battle 22 (Germany)",
       "system": "PS1",
       "tags": [
@@ -10912,6 +12407,8 @@
     },
     {
       "name": "龙珠 Z - 最终战役 22（西班牙版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dragon Ball Z - Ultimate Battle 22 (Spain)",
       "system": "PS1",
       "tags": [
@@ -10926,6 +12423,8 @@
     },
     {
       "name": "龙的传说（欧版）",
+      "genre": "角色扮演",
+      "subgenre": "动作角色扮演",
       "name_en": "Dragon Tales - Dragonseek (Europe)",
       "system": "PS1",
       "tags": [
@@ -10940,6 +12439,7 @@
     },
     {
       "name": "屠龙战记（欧版）（第 1 张盘）",
+      "genre": "角色扮演",
       "name_en": "Dragon Valor (Europe) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10955,6 +12455,7 @@
     },
     {
       "name": "屠龙战记（欧版）（第 2 张盘）",
+      "genre": "角色扮演",
       "name_en": "Dragon Valor (Europe) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -10970,6 +12471,7 @@
     },
     {
       "name": "屠龙战记（德版）（第 1 张盘）",
+      "genre": "角色扮演",
       "name_en": "Dragon Valor (Germany) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -10985,6 +12487,7 @@
     },
     {
       "name": "屠龙战记（德版）（第 2 张盘）",
+      "genre": "角色扮演",
       "name_en": "Dragon Valor (Germany) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -11000,6 +12503,7 @@
     },
     {
       "name": "屠龙战记（意版）（第 1 张盘）",
+      "genre": "角色扮演",
       "name_en": "Dragon Valor (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -11015,6 +12519,7 @@
     },
     {
       "name": "屠龙战记（意版）（第 2 张盘）",
+      "genre": "角色扮演",
       "name_en": "Dragon Valor (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -11030,6 +12535,8 @@
     },
     {
       "name": "龙之心 - 火与钢（欧版）（En/Fr/De）",
+      "genre": "动作",
+      "subgenre": "动作过关",
       "name_en": "DragonHeart - Fire & Steel (Europe) (En,Fr,De)",
       "system": "PS1",
       "tags": [
@@ -11044,6 +12551,8 @@
     },
     {
       "name": "火爆狂飙（欧版）",
+      "genre": "竞速",
+      "subgenre": "战斗竞速",
       "name_en": "Dragstars (Europe)",
       "system": "PS1",
       "tags": [
@@ -11058,6 +12567,8 @@
     },
     {
       "name": "夜半童惊魂（法版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Dream Story - Les Aventures de Tim et Lola (France)",
       "system": "PS1",
       "tags": [
@@ -11072,6 +12583,7 @@
     },
     {
       "name": "梦境（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
       "name_en": "Dreams (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -11086,6 +12598,8 @@
     },
     {
       "name": "车神（欧版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver (Europe)",
       "system": "PS1",
       "tags": [
@@ -11100,6 +12614,8 @@
     },
     {
       "name": "车神（法版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver (France)",
       "system": "PS1",
       "tags": [
@@ -11114,6 +12630,8 @@
     },
     {
       "name": "车神（德版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver (Germany)",
       "system": "PS1",
       "tags": [
@@ -11128,6 +12646,8 @@
     },
     {
       "name": "车神（意版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver (Italy)",
       "system": "PS1",
       "tags": [
@@ -11142,6 +12662,8 @@
     },
     {
       "name": "车神 2（欧版）（第 1 张盘）（v1.0）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Europe) (Disc 1) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -11157,6 +12679,8 @@
     },
     {
       "name": "车神 2（欧版）（第 1 张盘）（v1.1）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Europe) (Disc 1) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -11172,6 +12696,8 @@
     },
     {
       "name": "车神 2（欧版）（第 2 张盘）（v1.0）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Europe) (Disc 2) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -11187,6 +12713,8 @@
     },
     {
       "name": "车神 2（欧版）（第 2 张盘）（v1.1）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Europe) (Disc 2) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -11202,6 +12730,8 @@
     },
     {
       "name": "车神 2（法版）（第 1 张盘）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (France) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -11217,6 +12747,8 @@
     },
     {
       "name": "车神 2（法版）（第 2 张盘）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (France) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -11232,6 +12764,8 @@
     },
     {
       "name": "车神 2（德版）（第 1 张盘）（v1.0）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Germany) (Disc 1) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -11247,6 +12781,8 @@
     },
     {
       "name": "车神 2（德版）（第 1 张盘）（v1.1）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Germany) (Disc 1) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -11262,6 +12798,8 @@
     },
     {
       "name": "车神 2（德版）（第 2 张盘）（v1.0）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Germany) (Disc 2) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -11277,6 +12815,8 @@
     },
     {
       "name": "车神 2（德版）（第 2 张盘）（v1.1）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Germany) (Disc 2) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -11292,6 +12832,8 @@
     },
     {
       "name": "车神 2（意版）（第 1 张盘）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Italy) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -11307,6 +12849,8 @@
     },
     {
       "name": "车神 2（意版）（第 2 张盘）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Italy) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -11322,6 +12866,8 @@
     },
     {
       "name": "车神 2（西班牙版）（第 1 张盘）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Spain) (Disc 1)",
       "system": "PS1",
       "tags": [
@@ -11337,6 +12883,8 @@
     },
     {
       "name": "车神 2（西班牙版）（第 2 张盘）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Driver 2 - Back on the Streets (Spain) (Disc 2)",
       "system": "PS1",
       "tags": [
@@ -11352,6 +12900,8 @@
     },
     {
       "name": "杜卡迪摩托世界（欧版）（Fr/De/It）",
+      "genre": "竞速",
+      "subgenre": "摩托竞速",
       "name_en": "Ducati World (Europe) (Fr,De,It)",
       "system": "PS1",
       "tags": [
@@ -11366,6 +12916,8 @@
     },
     {
       "name": "杜卡迪摩托世界（欧版）",
+      "genre": "竞速",
+      "subgenre": "摩托竞速",
       "name_en": "Ducati World (Europe)",
       "system": "PS1",
       "tags": [
@@ -11380,6 +12932,8 @@
     },
     {
       "name": "毁灭公爵 3D（欧版）",
+      "genre": "射击",
+      "subgenre": "第一人称射击",
       "name_en": "Duke Nukem (Europe)",
       "system": "PS1",
       "tags": [
@@ -11394,6 +12948,8 @@
     },
     {
       "name": "毁灭公爵 - 宝贝们的领地（欧版）（En/Fr/De/Es/It）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Duke Nukem - Land of the Babes (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -11408,6 +12964,8 @@
     },
     {
       "name": "毁灭公爵 - 宝贝们的领地（法版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Duke Nukem - Land of the Babes (France)",
       "system": "PS1",
       "tags": [
@@ -11422,6 +12980,8 @@
     },
     {
       "name": "毁灭公爵 - 杀戮时刻（欧版）（v1.0）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Duke Nukem - Time to Kill (Europe) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -11436,6 +12996,8 @@
     },
     {
       "name": "毁灭公爵 - 杀戮时刻（欧版）（v1.1）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Duke Nukem - Time to Kill (Europe) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -11450,6 +13012,8 @@
     },
     {
       "name": "毁灭公爵 - 杀戮时刻（法版）",
+      "genre": "射击",
+      "subgenre": "第三人称射击",
       "name_en": "Duke Nukem - Time to Kill (France)",
       "system": "PS1",
       "tags": [
@@ -11464,6 +13028,8 @@
     },
     {
       "name": "哈兹达赛车 2（欧版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Dukes of Hazzard II, The - Daisy Dukes It Out (Europe)",
       "system": "PS1",
       "tags": [
@@ -11478,6 +13044,8 @@
     },
     {
       "name": "哈兹达赛车（欧版）",
+      "genre": "竞速",
+      "subgenre": "赛车",
       "name_en": "Dukes of Hazzard, The - Racing for Home (Europe)",
       "system": "PS1",
       "tags": [
@@ -11492,6 +13060,8 @@
     },
     {
       "name": "沙丘 2000（欧版）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Dune 2000 (Europe)",
       "system": "PS1",
       "tags": [
@@ -11506,6 +13076,8 @@
     },
     {
       "name": "沙丘 2000（法版）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Dune 2000 (France)",
       "system": "PS1",
       "tags": [
@@ -11520,6 +13092,8 @@
     },
     {
       "name": "沙丘 2000（德版）",
+      "genre": "策略",
+      "subgenre": "即时战略",
       "name_en": "Dune 2000 (Germany)",
       "system": "PS1",
       "tags": [
@@ -11534,6 +13108,8 @@
     },
     {
       "name": "真三国无双（欧版）",
+      "genre": "格斗",
+      "subgenre": "对战格斗",
       "name_en": "Dynasty Warriors (Europe)",
       "system": "PS1",
       "tags": [
@@ -11548,6 +13124,8 @@
     },
     {
       "name": "ET外星人 - 星际任务（欧版）（En/Fr/De/Es/It）",
+      "genre": "动作",
+      "subgenre": "动作冒险",
       "name_en": "E.T. the Extra-Terrestrial - Interplanetary Mission (Europe) (En,Fr,De,Es,It)",
       "system": "PS1",
       "tags": [
@@ -11562,6 +13140,8 @@
     },
     {
       "name": "EA体育越野狂飙（欧版）",
+      "genre": "竞速",
+      "subgenre": "越野竞速",
       "name_en": "EA Sports Supercross (Europe)",
       "system": "PS1",
       "tags": [
@@ -11576,6 +13156,8 @@
     },
     {
       "name": "EA体育越野狂飙 2000（欧版）（En/Fr/De/Es/It/Nl/Sv）",
+      "genre": "竞速",
+      "subgenre": "越野竞速",
       "name_en": "EA Sports Supercross 2000 (Europe) (En,Fr,De,Es,It,Nl,Sv)",
       "system": "PS1",
       "tags": [
@@ -11590,6 +13172,8 @@
     },
     {
       "name": "ECW混沌摔角（欧版）",
+      "genre": "体育",
+      "subgenre": "摔角",
       "name_en": "ECW Anarchy Rulz (Europe)",
       "system": "PS1",
       "tags": [
@@ -11604,6 +13188,8 @@
     },
     {
       "name": "ECW混沌摔角（德版）",
+      "genre": "体育",
+      "subgenre": "摔角",
       "name_en": "ECW Anarchy Rulz (Germany)",
       "system": "PS1",
       "tags": [
@@ -11618,6 +13204,8 @@
     },
     {
       "name": "ECW摔跤锦标赛（欧版）（v1.0）",
+      "genre": "体育",
+      "subgenre": "摔角",
       "name_en": "ECW Hardcore Revolution (Europe) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -11632,6 +13220,8 @@
     },
     {
       "name": "ECW摔跤锦标赛（欧版）（v1.1）",
+      "genre": "体育",
+      "subgenre": "摔角",
       "name_en": "ECW Hardcore Revolution (Europe) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -11646,6 +13236,8 @@
     },
     {
       "name": "ECW摔跤锦标赛（德版）（v1.0）",
+      "genre": "体育",
+      "subgenre": "摔角",
       "name_en": "ECW Hardcore Revolution (Germany) (v1.0)",
       "system": "PS1",
       "tags": [
@@ -11660,6 +13252,8 @@
     },
     {
       "name": "ECW摔跤锦标赛（德版）（v1.1）",
+      "genre": "体育",
+      "subgenre": "摔角",
       "name_en": "ECW Hardcore Revolution (Germany) (v1.1)",
       "system": "PS1",
       "tags": [
@@ -11674,6 +13268,8 @@
     },
     {
       "name": "蚯蚓吉姆 2（欧版）",
+      "genre": "动作",
+      "subgenre": "平台动作",
       "name_en": "Earthworm Jim 2 (Europe)",
       "system": "PS1",
       "tags": [
@@ -11688,6 +13284,8 @@
     },
     {
       "name": "埃及公元前 1156 - 法老之墓（意版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Egypt 1156 A.C. - L'Enigma Della Tomba Reale (Italy)",
       "system": "PS1",
       "tags": [
@@ -11702,6 +13300,8 @@
     },
     {
       "name": "埃及公元前 1156 - 法老之墓（欧版）（En/Es/Nl/Sv）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Egypt 1156 B.C. - Tomb of the Pharaoh (Europe) (En,Es,Nl,Sv)",
       "system": "PS1",
       "tags": [
@@ -11716,6 +13316,8 @@
     },
     {
       "name": "埃及之谜 2 - 赫利奥波利斯预言（德版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Egypt II - Die Prophezeiung von Helipolis (Germany)",
       "system": "PS1",
       "tags": [
@@ -11730,6 +13332,8 @@
     },
     {
       "name": "埃及之谜 2 - 赫利奥波利斯预言（欧版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Egypt II - The Heliopolis Prophecy (Europe)",
       "system": "PS1",
       "tags": [
@@ -11744,6 +13348,8 @@
     },
     {
       "name": "埃及公元前 1156 - 法老之墓（法版）",
+      "genre": "冒险",
+      "subgenre": "解谜冒险",
       "name_en": "Egypte 1156 AV. J.-C. - L'Enigme de la Tombe Royale (France)",
       "system": "PS1",
       "tags": [
@@ -11758,6 +13364,8 @@
     },
     {
       "name": "神佑擂台（欧版）",
+      "genre": "体育",
+      "subgenre": "摔角",
       "name_en": "Ehrgeiz - God Bless the Ring (Europe)",
       "system": "PS1",
       "tags": [
@@ -11772,6 +13380,8 @@
     },
     {
       "name": "Elf Masters 方程式卡丁车：特别版（法版）",
+      "genre": "竞速",
+      "subgenre": "卡丁车",
       "name_en": "Elf Masters presente Formula Karts - Special Edition (France)",
       "system": "PS1",
       "tags": [
